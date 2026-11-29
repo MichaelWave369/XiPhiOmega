@@ -61,3 +61,28 @@ Generate with `node scripts/demonstrate.mjs xpo9-output`, then verify with `pyth
 9. Integrated demonstration with independent verification
 
 All nine initial reference experiments are supplied here. Native adapters and independent maintainer reproduction remain future collaboration gates, not established results.
+
+## Operation EMET — second research ladder (XPO-010–018)
+
+A nine-phase synthetic research program inspired by relational geometry, reciprocal dynamics and restoration. These are executable reference experiments, not validation of mystical cosmology or production integrations.
+
+| Phase | Protocol | Scope |
+|---|---|---|
+| 01 | [XPO-010](docs/XPO-010.md) | Reciprocal dynamics and conserved integer exchange |
+| 02 | [XPO-011](docs/XPO-011.md) | 231 Gates / equal-update topology |
+| 03 | [XPO-012](docs/XPO-012.md) | Nested domains and boundary accounting |
+| 04 | [XPO-013](docs/XPO-013.md) | Classical coupled oscillators |
+| 05 | [XPO-014](docs/XPO-014.md) | Simulated fragmentation and reconnection |
+| 06 | [XPO-015](docs/XPO-015.md) | Deterministic restoration |
+| 07 | [XPO-016](docs/XPO-016.md) | Signed history commitments |
+| 08 | [XPO-017](docs/XPO-017.md) | Cross-runtime signed round trip |
+| 09 | [XPO-018](docs/XPO-018.md) | Unified offline evidence laboratory |
+
+With Node 20+, Python 3.10+ and OpenSSL 3 CLI:
+
+```sh
+python3 scripts/emet_lab.py generate emet-output
+python3 scripts/emet_lab.py check emet-output
+```
+
+Open `emet-output/report.html` to explore the evidence; the eight experiment artifacts contain 213 heterogeneous case records, including intentional refusals. The ninth phase orchestrates generation and artifact consistency checks. No operational signing keys, native adapters, real distributed transaction guarantees or external attestation are established.
