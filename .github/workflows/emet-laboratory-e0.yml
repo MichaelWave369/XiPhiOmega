@@ -1,0 +1,26 @@
+name: XPO-018 EMET Laboratory E0
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  laboratory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: openssl version
+      - run: python3 scripts/test_emet_lab.py
+      - run: python3 scripts/emet_lab.py generate emet-output
+      - run: python3 scripts/emet_lab.py check emet-output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: emet-unified-laboratory
+          path: emet-output/
