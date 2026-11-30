@@ -1,0 +1,32 @@
+name: EMET independent lineage E4
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  lineage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v4
+        with:
+          repository: MichaelWave369/NBGPocketMesh
+          ref: 7912d5bab40effb621906833f0ab83bad511018f
+          path: dependencies/emet-mesh
+          persist-credentials: false
+      - run: node tests/emet-lineage-conformance.mjs > lineage.json
+        env:
+          EMET_MESH_ROOT: ${{ github.workspace }}/dependencies/emet-mesh
+      - run: python3 scripts/verify_emet_lineage.py < lineage.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: emet-lineage-evidence
+          path: lineage.json
