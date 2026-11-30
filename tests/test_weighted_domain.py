@@ -56,9 +56,39 @@ class WeightedDomainTests(unittest.TestCase):
         self.assertEqual(first, select("adaptive", 0, random.Random(99)))
         inner = select("adaptive", 1, rng, demand("inner", 0))
         outer = select("adaptive", 1, rng, demand("outer", 0))
-        self.assertFalse(inner & outer)
-        for i in inner:
-            self.assertIn(i, mask(1))
+        eligible = mask(1)
+        self.assertNotEqual(inner, outer)
+        for chosen, workload in ((inner, "inner"), (outer, "outer")):
+            scores = demand(workload, 0)
+            self.assertEqual(len(chosen), SELECTION)
+            self.assertTrue(chosen <= eligible)
+            self.assertGreaterEqual(min(scores[i] for i in chosen),
+                                    max(scores[i] for i in eligible - chosen))
+            # At equal score, the documented step-dependent tie order wins.
+            for i in chosen:
+                for j in eligible - chosen:
+                    if scores[i] == scores[j]:
+                        self.assertLess((i - 37) % 144, (j - 37) % 144)
+            self.assertEqual(chosen, select("adaptive", 1, random.Random(99), scores))
+        # Every shared pocket must lie on the tied selection boundary.
+        inward, outward = demand("inner", 0), demand("outer", 0)
+        for i in inner & outer:
+            self.assertEqual(inward[i], min(inward[j] for j in inner))
+            self.assertEqual(outward[i], min(outward[j] for j in outer))
+
+    def test_adaptive_distinct_scores_partition(self):
+        # With strictly ordered opposing observations, disjointness IS required.
+        for t in range(4):
+            eligible = mask(t)
+            low = tuple(float(144-i) for i in range(144))
+            high = tuple(float(i) for i in range(144))
+            rng = random.Random(369)
+            a = select("adaptive", t, rng, low)
+            b = select("adaptive", t, rng, high)
+            self.assertEqual(a, frozenset(sorted(eligible)[:SELECTION]))
+            self.assertEqual(b, frozenset(sorted(eligible)[SELECTION:]))
+            self.assertFalse(a & b)
+            self.assertEqual(a | b, eligible)
 
     def test_refusals(self):
         for a,k in ((0,1),(-1,0),(7,0),(1,7),(1,float("nan")),(True,1)):
