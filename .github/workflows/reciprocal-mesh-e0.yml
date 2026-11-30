@@ -1,0 +1,23 @@
+name: XPO-021 reciprocal mesh
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  reciprocal-mesh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tests/test_reciprocal_mesh.py
+      - run: python3 scripts/reciprocal_mesh_lab.py > reciprocal-mesh.json
+      - run: python3 scripts/verify_reciprocal_mesh.py < reciprocal-mesh.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-021-reciprocal-mesh
+          path: reciprocal-mesh.json
+          if-no-files-found: error
