@@ -1,0 +1,32 @@
+name: EMET semantic continuity E5
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  semantic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v4
+        with:
+          repository: MichaelWave369/Altermath
+          ref: 919f3ec1fedb0f447d8bbec56cf9bccb7a4eecc8
+          path: dependencies/emet-altermath
+          persist-credentials: false
+      - run: node tests/emet-semantic-conformance.mjs > semantic.json
+        env:
+          EMET_ALTERMATH_ROOT: ${{ github.workspace }}/dependencies/emet-altermath
+      - run: python3 scripts/verify_emet_semantic.py < semantic.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: emet-semantic-evidence
+          path: semantic.json
