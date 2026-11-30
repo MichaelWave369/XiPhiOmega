@@ -1,0 +1,23 @@
+name: XPO-022 identity inheritance
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  identity-inheritance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tests/test_identity_inheritance.py
+      - run: python3 scripts/identity_inheritance_lab.py > identity-inheritance.json
+      - run: python3 scripts/verify_identity_inheritance.py < identity-inheritance.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-022-identity-inheritance
+          path: identity-inheritance.json
+          if-no-files-found: error
