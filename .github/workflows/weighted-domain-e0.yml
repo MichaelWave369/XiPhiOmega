@@ -1,0 +1,22 @@
+name: XPO-020 weighted domain
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  weighted-domain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tests/test_weighted_domain.py
+      - run: python3 scripts/weighted_domain_lab.py > weighted-domain.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-020-weighted-domain
+          path: weighted-domain.json
+          if-no-files-found: error
