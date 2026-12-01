@@ -1,0 +1,29 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "phase": "XPO-034",
+  "status": "LOCAL_VERIFIED",
+  "mathematical_prerequisite_main": "768505c69b5f2d4556221c02665ab515ea23c576",
+  "carried_verified_parent": "8368cdd09000a6571ddf0e040dbc68e7c69de1ed",
+  "parent_workflows_passed": 30,
+  "tests": {
+    "python": 6,
+    "independent_js_oracle": true,
+    "histories": 120,
+    "checkpoint_reconstructions": 288,
+    "inverse_projections": 24,
+    "involutions": 257
+  },
+  "artifact": {
+    "bytes": 839600,
+    "sha256": "d3cec167ef12645ae469e0009adf96fd2ffb3cb2819dd02f510d25ffc63114cc"
+  },
+  "source_hashes": {
+    "src/historical_replay.py": "5116eadaeb962831d562bd10030c60816527c70a159b80c1c5f1ebbd1e8955da",
+    "scripts/historical_replay_lab.py": "00f985de3e19c68f3c8b285cb285967e62fbc0d9f592d1d352ce62e53870523b",
+    "scripts/verify_historical_replay.mjs": "d1feca401e3d732371e1393ba5c8d3765e9115e8bced3012a530645b1d93079d"
+  },
+  "new_dependencies": [],
+  "deviations": [],
+  "pin_custody_external_verified": false,
+  "independent_maintainer_reproduction": false
+}

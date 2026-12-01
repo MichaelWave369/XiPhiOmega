@@ -1,0 +1,27 @@
+name: XPO-034 historical replay
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  historical-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_historical_replay.py
+      - run: python3 scripts/historical_replay_lab.py > historical-replay.json
+      - run: node scripts/verify_historical_replay.mjs < historical-replay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-034-historical-replay
+          path: historical-replay.json
+          if-no-files-found: error

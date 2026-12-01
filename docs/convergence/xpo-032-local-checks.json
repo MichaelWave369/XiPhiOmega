@@ -1,0 +1,30 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "phase": "XPO-032",
+  "status": "LOCAL_VERIFIED",
+  "base_main": "768505c69b5f2d4556221c02665ab515ea23c576",
+  "verified_prerequisite_head": "33d03a4dc537c05a6b881cca427c5b2a998df5e5",
+  "prerequisite_main_workflows_passed": 28,
+  "tests": {
+    "python": 6,
+    "independent_js_oracle": true,
+    "exhaustive_crt_combinations": 1296,
+    "nested_snapshots": 36,
+    "small_alignment_cases": 60,
+    "canonical_controls": 4
+  },
+  "artifact": {
+    "bytes": 87629,
+    "sha256": "53b30f673bc73618c143d2248bc0a6de4784458a2abd0c43f3a4f93504766e0b"
+  },
+  "source_hashes": {
+    "src/nested_phase.py": "8e7f37ceeaea3a8b9500755da8ad0bfd424c0f5730a47ebcbd6b0243666666b7",
+    "scripts/nested_phase_lab.py": "4386f75989eec7e52456f2c0a96331a4073cd04b37c72c0b4a37f2046c4707ef",
+    "scripts/verify_nested_phase.mjs": "4d0d6776e44cdc68494e3a9edb269567bef435cd1f10a0f5aee0eb8151568c4f"
+  },
+  "independent_maintainer_reproduction": false,
+  "new_dependencies": [],
+  "deviations": [],
+  "ci": "PENDING; final receipt on phase issue #45",
+  "merge_authority": "human only"
+}

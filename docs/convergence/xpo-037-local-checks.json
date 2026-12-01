@@ -1,0 +1,100 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "phase": "XPO-037",
+  "status": "LOCAL_VERIFIED",
+  "verified_parent": "c7e2d9a2ed141c72b060230d2e94d28612d3c3f3",
+  "parent_workflows_passed": 33,
+  "tests": {
+    "python": 6,
+    "independent_js_oracle": true,
+    "matched_graphs": 3,
+    "ordered_paths_per_graph": 324,
+    "smaller_cut_controls": 22769,
+    "two_generations_equal": true
+  },
+  "artifact": {
+    "bytes": 13384,
+    "sha256": "7442388fec276056b55fe4c8712cb944084503ae672d88877a5d2c8b3889c7a3"
+  },
+  "observations": [
+    {
+      "diameter": 3,
+      "mean_distance": {
+        "denominator": 51,
+        "numerator": 101
+      },
+      "vertex_connectivity": {
+        "cut": [
+          1,
+          6,
+          8
+        ],
+        "value": 3
+      },
+      "edge_connectivity": {
+        "cut": [
+          5,
+          27,
+          28
+        ],
+        "value": 3
+      },
+      "name": "aegis"
+    },
+    {
+      "diameter": 3,
+      "mean_distance": {
+        "denominator": 51,
+        "numerator": 107
+      },
+      "vertex_connectivity": {
+        "cut": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "value": 4
+      },
+      "edge_connectivity": {
+        "cut": [
+          0,
+          5,
+          6,
+          7
+        ],
+        "value": 4
+      },
+      "name": "circulant_plus3"
+    },
+    {
+      "diameter": 4,
+      "mean_distance": {
+        "denominator": 51,
+        "numerator": 112
+      },
+      "vertex_connectivity": {
+        "cut": [
+          2,
+          4,
+          9,
+          15
+        ],
+        "value": 4
+      },
+      "edge_connectivity": {
+        "cut": [
+          0,
+          5,
+          6,
+          7
+        ],
+        "value": 4
+      },
+      "name": "torus_plus3"
+    }
+  ],
+  "optimality_claim": false,
+  "physical_budget_match": false,
+  "quantum_code": false
+}

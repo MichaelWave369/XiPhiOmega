@@ -1,0 +1,53 @@
+name: XPO-036 Coupled Recurrence laboratory
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  recurrence-laboratory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/checkout@v4
+        with:
+          repository: MichaelWave369/PhiMemory9
+          ref: d6e5ab1bead458d9af37636d2e81782bf4314276
+          path: dependencies/recurrence/memory
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: MichaelWave369/Altermath
+          ref: 919f3ec1fedb0f447d8bbec56cf9bccb7a4eecc8
+          path: dependencies/recurrence/altermath
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: MichaelWave369/NBGPocketMesh
+          ref: 7912d5bab40effb621906833f0ab83bad511018f
+          path: dependencies/recurrence/mesh
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: MichaelWave369/PhiOS
+          ref: 60c7fa5917ba42db7eabcb49849d81843885a583
+          path: dependencies/recurrence/phios
+          persist-credentials: false
+      - run: python3 tests/test_recurrence_lab.py
+        env:
+          XPO035_DEPENDENCIES: ${{ github.workspace }}/dependencies/recurrence
+      - run: python3 scripts/recurrence_lab.py generate recurrence-output --dependencies dependencies/recurrence
+      - run: python3 scripts/recurrence_lab.py check recurrence-output --dependencies dependencies/recurrence
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-036-coupled-recurrence-laboratory
+          path: recurrence-output/
+          if-no-files-found: error

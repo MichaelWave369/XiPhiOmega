@@ -3,7 +3,133 @@
 Controlling scope and complete phase register: [dashboard](OPERATION_CONVERGENCE.md).
 Master initiative: [#33](https://github.com/MichaelWave369/XiPhiOmega/issues/33).
 
-## Current checkpoint
+## Current authoritative checkpoint — continuation
+
+The main branch was fetched and verified at `768505c69b5f2d4556221c02665ab515ea23c576`,
+the **actual main merge** of XPO-031 #44. Its implementation head
+`33d03a4dc537c05a6b881cca427c5b2a998df5e5` and the main merge each passed 28/28
+workflows. Head ancestry in main was verified locally. XPO-030 tree
+`142a0580ade65bc6c838849ea59821729dc5e8f8` exactly matches import commit
+`24922bf4833f3596cbc83d25bb33e570e481068c`; that import is now in main through #44.
+The earlier feature-base merge of #42 alone did not establish main integration.
+
+XPO-032 is CI_VERIFIED, [PR #46](https://github.com/MichaelWave369/XiPhiOmega/pull/46),
+head `f14e888918f2a3416dcb46c6a4605b01643f2ce6`, targeting main directly and
+unmerged at this snapshot. All 29 workflows passed. Six Python tests and the independent JS oracle pass:
+36 snapshots, 60 exhaustive small alignment cases and four canonical/static/
+incompatible controls. [Contract](XPO-032.md), [phase #45](https://github.com/MichaelWave369/XiPhiOmega/issues/45).
+Its exact published SHA, CI and artifact receipt are recorded on #45 and master
+#33 without changing the tested commit solely to name itself.
+
+XPO-033 is CI_VERIFIED at `8368cdd09000a6571ddf0e040dbc68e7c69de1ed`, [PR #48](https://github.com/MichaelWave369/XiPhiOmega/pull/48),
+all 30/30 workflows passed. It carries the
+unchanged verified XPO-032 implementation/tests, with its own direct-to-main PR;
+the parent is not misrepresented as merged. Mathematical dependencies XPO-026/029
+are already in main. Six Python tests, independent JS receipt/dense replay, 176
+cases and 528 full matrix passes pass; actual file mutation and forged accounting
+controls pass. Timing was executed into a separate nondeterministic artifact.
+[Contract](XPO-033.md), [phase #47](https://github.com/MichaelWave369/XiPhiOmega/issues/47).
+XPO-032's exact CI metadata is in [receipt](convergence/xpo-032-ci.json).
+
+XPO-034 is CI_VERIFIED at `fea3e10726b435a7ce030763c043ad75721d8be9`, [PR #50](https://github.com/MichaelWave369/XiPhiOmega/pull/50),
+all 31/31 workflows passed, carrying unchanged
+verified XPO-032/033 implementation with a direct-to-main PR. Six tests and the
+independent JS oracle pass: 120 histories, 288 checkpoint/suffix reconstructions,
+24 inverse projections and 257 reversible bit transforms. XPO-031's transition
+set remains untouched; a separate versioned journal adds payload reset and retained
+checkpoint/head commitments. [Contract](XPO-034.md), [phase #49](https://github.com/MichaelWave369/XiPhiOmega/issues/49).
+XPO-033's CI receipt is [here](convergence/xpo-033-ci.json). Neither feature branch
+is assumed to be integrated into main; recheck merge state before continuing.
+
+XPO-035 is CI_VERIFIED at `957105b90e01314e94831d353b8bef578f045fed`,
+[PR #52](https://github.com/MichaelWave369/XiPhiOmega/pull/52), all 32/32 workflows
+passed. Five tests and the independent JS oracle pass. Actual clean pinned MIT-source
+calls cover six opaque PhiMemory9 storage/transfer/cold-reopen packets, six simulated-metadata
+native PocketMesh routes, two native Altermath bit round trips, and six native PhiOS
+unsupported-packet refusals. [Audit](convergence/xpo-035-audit.json), [contract](XPO-035.md),
+[phase #51](https://github.com/MichaelWave369/XiPhiOmega/issues/51),
+[CI receipt](convergence/xpo-035-ci.json). Native clock execution remains unestablished.
+PhiGenesis reuse is license/input-contract blocked; inspected PhiChronos/PhiStream
+APIs and frozen PhiOS advisory lack their required recurrence contracts. Dependency
+directories must be clean exact checkouts; no existing user database is used.
+
+XPO-036 is CI_VERIFIED at `c7e2d9a2ed141c72b060230d2e94d28612d3c3f3`,
+[PR #54](https://github.com/MichaelWave369/XiPhiOmega/pull/54), all 33/33 workflows passed. A separate
+direct-to-main candidate carrying unchanged verified XPO-032–035 prerequisites.
+[Contract](XPO-036.md), [phase #53](https://github.com/MichaelWave369/XiPhiOmega/issues/53).
+Its eleven-file offline bundle runs eight producers, independent JS oracles and
+focused suites, then regenerates each protocol byte-for-byte. Index, summary and
+standalone report retain source/evidence commitments and all native blockers.
+Six integration tests include missing/altered/source-drift and internally rehashed
+fabrication controls. Embedded report controls and 168 exact mathematical scenes
+are executable tests, not a browser layout witness. The cloud browser could not
+reach this workspace and the local Chromium binary is absent. Both XPO-027 and
+XPO-036 visual/responsive review remain pending. No browser policy was bypassed.
+
+This is a coherent Mission II research checkpoint with blocked native bindings
+and visual qualification; do not claim a production release or complete native
+integration. No automatic merge. Recheck actual main and every PR before resuming.
+XPO-036 exact-head receipt: [CI metadata](convergence/xpo-036-ci.json).
+
+XPO-037 is CI_VERIFIED at `3202fa2291def44543fb945817702804108a3845`,
+[PR #56](https://github.com/MichaelWave369/XiPhiOmega/pull/56), 34/34 workflows,
+with three exact
+18-vertex/39-edge fixtures and independent Floyd-Warshall/exhaustive-cut checking.
+[Contract](XPO-037.md), [phase #55](https://github.com/MichaelWave369/XiPhiOmega/issues/55).
+Aegis has diameter 3 and vertex/edge connectivity 3; both conventional controls
+have connectivity 4, so no symmetry/optimality claim is made. Six tests pass.
+XPO-037 [CI receipt](convergence/xpo-037-ci.json) preserves its exact-head evidence.
+
+XPO-038 is CI_VERIFIED at `69e6cb4c1a67bc50e8864bca80be5a093de88df3`,
+[PR #58](https://github.com/MichaelWave369/XiPhiOmega/pull/58), all 35/35 workflows,
+[contract](XPO-038.md), [phase #57](https://github.com/MichaelWave369/XiPhiOmega/issues/57).
+The canonical binary incidence/cycle code has length 39, rank 17, dimension 22,
+minimum distance 3. Six tests, 1,024 local message round trips and independent JS
+checking pass. Evidence contains 152 encodings, all 39 single/741 double errors,
+and undetectable triangle/six-cycle controls. Detection through two errors is
+distinct from unique correction through one under an error-count assumption.
+XPO-038 [CI receipt](convergence/xpo-038-ci.json) preserves exact-head evidence.
+
+XPO-039 is LOCAL_VERIFIED on `research/xpo-039-aegis-localization`,
+[contract](XPO-039.md), [phase #59](https://github.com/MichaelWave369/XiPhiOmega/issues/59).
+Seven tests plus unchanged six-test graph and six-test cycle regressions pass.
+Independent JS endpoint parity and graph-component/leaf-peeling verification
+checks all 39 singles, 741 doubles, 39 single-syndrome aliases and 788 erasure
+cases. Default localization retains uncertainty and performs no correction.
+A false at-most-one-error premise miscorrects 60 doubles; 681 refuse. Known
+erasures distinguish unique, ambiguous and inconsistent systems; a wrong unerased
+bit can still yield a unique wrong codeword. No parity authentication claim.
+
+This is the requested Aegis opening checkpoint, not all of Mission III. Stop
+expanding at this natural milestone and preserve publication/CI receipts. Next
+executable action: XPO-040 distributed erasure recovery, using the verified
+canonical code, explicit placement/transport model and preserved erasure premises.
+Recheck main/PR state first; all candidates since XPO-032 target main and remain
+unmerged at this snapshot. XPO-040–045 and LEMMA-001–009 remain roadmap.
+
+Controlling continuation input SHA-256:
+`ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.
+Its original private text is not republished. Priority: XPO-032–034, then the
+actual interface/license audit XPO-035 and unified lab XPO-036. Aegis XPO-037–039
+may begin after a coherent verified Mission II checkpoint. No automatic merge.
+
+Reproduce XPO-032 with:
+
+```sh
+python3 tests/test_nested_phase.py
+python3 scripts/nested_phase_lab.py > nested-phase.json
+node scripts/verify_nested_phase.mjs < nested-phase.json
+```
+
+Sampling is continuous rational parent/child composition followed by one floor
+at each global query. Negative floor and resource refusals are part of the contract.
+The alignment `period` denotes a valid common repeat modulus, not necessarily
+the minimal period after constraints are filtered. Preserve XPO-029 definitions.
+
+Read the current master/phase trackers and fresh merge state before resuming.
+The sections below are historical receipts and superseded next-action text.
+
+## Historical XPO-028 checkpoint
 
 - Mission II, candidate XPO-028 E0, branch `research/xpo-028-modular-traversal`.
 - Last verified merged baseline: `7a1e89b1437a057f40930c0233fdac605b25f0a1`.

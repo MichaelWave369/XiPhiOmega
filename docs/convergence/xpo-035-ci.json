@@ -1,0 +1,258 @@
+{
+  "schema": "xpo.convergence.ci-receipt.v1",
+  "phase": "XPO-035",
+  "implementation_sha": "957105b90e01314e94831d353b8bef578f045fed",
+  "pr": 52,
+  "base": "main",
+  "status": "CI_VERIFIED",
+  "merged": false,
+  "workflows": [
+    {
+      "id": 46573155360,
+      "name": "XPO-031 developmental continuity",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155360"
+    },
+    {
+      "id": 46573155701,
+      "name": "XPO-029 exact coupled phase",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155701"
+    },
+    {
+      "id": 46573155541,
+      "name": "XPO conformance",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155541"
+    },
+    {
+      "id": 46573155459,
+      "name": "XPO-014 Shevirah E0",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155459"
+    },
+    {
+      "id": 46573155527,
+      "name": "XPO-012 Nested E0",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155527"
+    },
+    {
+      "id": 46573155485,
+      "name": "XPO-034 historical replay",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155485"
+    },
+    {
+      "id": 46573155717,
+      "name": "XPO-032 nested phase synchronization",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155717"
+    },
+    {
+      "id": 46573155677,
+      "name": "XPO-035 recurrence interoperability",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155677"
+    },
+    {
+      "id": 46573155467,
+      "name": "XPO-025 pocket residency",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155467"
+    },
+    {
+      "id": 46573155610,
+      "name": "XPO-011 Gates E0",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155610"
+    },
+    {
+      "id": 46573155429,
+      "name": "XPO-024 temporal continuity",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155429"
+    },
+    {
+      "id": 46573155366,
+      "name": "XPO-033 operator-based residency",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155366"
+    },
+    {
+      "id": 46573155632,
+      "name": "EMET fragmentation recovery E6",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155632"
+    },
+    {
+      "id": 46573155674,
+      "name": "XPO-017 EMET Interop E0",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155674"
+    },
+    {
+      "id": 46573155683,
+      "name": "XPO-010 EMET E0",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155683"
+    },
+    {
+      "id": 46573155691,
+      "name": "XPO-021 reciprocal mesh",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155691"
+    },
+    {
+      "id": 46573155491,
+      "name": "EMET semantic continuity E5",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155491"
+    },
+    {
+      "id": 46573155510,
+      "name": "XPO-023 nested activation",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155510"
+    },
+    {
+      "id": 46573155590,
+      "name": "XPO-013 Resonance E0",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155590"
+    },
+    {
+      "id": 46573155402,
+      "name": "XPO-018 EMET Laboratory E0",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155402"
+    },
+    {
+      "id": 46573155583,
+      "name": "EMET independent lineage E4",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155583"
+    },
+    {
+      "id": 46573155706,
+      "name": "XPO-016 EMET Provenance E0",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155706"
+    },
+    {
+      "id": 46573155498,
+      "name": "EMET ecosystem verification E8",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155498"
+    },
+    {
+      "id": 46573155439,
+      "name": "XPO-028 exact modular traversal",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155439"
+    },
+    {
+      "id": 46573155392,
+      "name": "XPO-030 complete state identity",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155392"
+    },
+    {
+      "id": 46573155505,
+      "name": "XPO-015 Tikkun E0",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155505"
+    },
+    {
+      "id": 46573155526,
+      "name": "XPO-026 weight streaming",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155526"
+    },
+    {
+      "id": 46573155358,
+      "name": "XPO-020 weighted domain",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155358"
+    },
+    {
+      "id": 46573155494,
+      "name": "XPO-019 activation mesh",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155494"
+    },
+    {
+      "id": 46573155543,
+      "name": "XPO-022 identity inheritance",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155543"
+    },
+    {
+      "id": 46573155388,
+      "name": "EMET Embodiment E1 portability",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155388"
+    },
+    {
+      "id": 46573155430,
+      "name": "XPO-027 Recursive Genesis laboratory",
+      "sha": "957105b90e01314e94831d353b8bef578f045fed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46573155430"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15451905130,
+      "name": "xpo-035-recurrence-interop",
+      "size_in_bytes": 4329,
+      "url": "https://api.github.com/repos/MichaelWave369/XiPhiOmega/actions/artifacts/15451905130",
+      "archive_download_url": "https://api.github.com/repos/MichaelWave369/XiPhiOmega/actions/artifacts/15451905130/zip",
+      "expired": false,
+      "created_at": "2026-12-01T04:05:15Z",
+      "expires_at": "2027-03-01T04:04:58Z",
+      "updated_at": "2026-12-01T04:05:15Z",
+      "digest": "sha256:d1ef596073540588b4584554dc550bd2898c795efbead443fae508164317dc28",
+      "workflow_run": {
+        "id": 46573155677,
+        "repository_id": 1472670488,
+        "head_repository_id": 1472670488,
+        "head_branch": "research/xpo-035-recurrence-interop",
+        "head_sha": "957105b90e01314e94831d353b8bef578f045fed"
+      }
+    }
+  ],
+  "artifact_archive_downloaded": false,
+  "independent_maintainer_reproduction": false
+}

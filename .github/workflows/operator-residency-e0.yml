@@ -1,0 +1,29 @@
+name: XPO-033 operator-based residency
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  operator-residency:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_operator_residency.py
+      - run: python3 scripts/operator_residency_lab.py --timings operator-residency-timing.json > operator-residency.json
+      - run: node scripts/verify_operator_residency.mjs < operator-residency.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-033-operator-residency
+          path: |
+            operator-residency.json
+            operator-residency-timing.json
+          if-no-files-found: error

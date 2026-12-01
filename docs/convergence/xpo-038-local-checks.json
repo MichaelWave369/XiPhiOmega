@@ -1,0 +1,34 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "phase": "XPO-038",
+  "status": "LOCAL_VERIFIED",
+  "verified_parent": "3202fa2291def44543fb945817702804108a3845",
+  "parent_ci_gate": "PASSED",
+  "tests": {
+    "python": 6,
+    "graph_regression_python": 6,
+    "independent_js_oracle": true,
+    "message_round_trips": 1024,
+    "evidence_encodings": 152,
+    "single_errors": 39,
+    "distinct_double_errors": 741,
+    "two_generations_equal": true,
+    "undetectable_cycles": [
+      3,
+      6
+    ]
+  },
+  "artifact": {
+    "bytes": 111931,
+    "sha256": "963a25dcbd41b389e294dfe6377abe0091e61c53742adc64f4f11e1aa42cb136"
+  },
+  "length": 39,
+  "rank": 17,
+  "dimension": 22,
+  "minimum_distance": 3,
+  "detection_through_weight": 2,
+  "unique_correction_through_weight_under_error_count_assumption": 1,
+  "correction_implemented": false,
+  "quantum_code": false,
+  "parent_workflows_passed": 34
+}
