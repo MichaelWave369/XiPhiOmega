@@ -1,0 +1,27 @@
+name: XPO-037 Aegis graph
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  graph:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_aegis_graph.py
+      - run: python3 scripts/aegis_graph_lab.py > aegis-graph.json
+      - run: node scripts/verify_aegis_graph.mjs < aegis-graph.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-037-aegis-graph
+          path: aegis-graph.json
+          if-no-files-found: error

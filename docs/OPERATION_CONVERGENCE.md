@@ -32,8 +32,9 @@ by this checkpoint and current master #33/phase receipts.
 | XPO-033 | CI_VERIFIED; main-targeting #48 unmerged | `8368cdd09000a6571ddf0e040dbc68e7c69de1ed`, 30/30 workflows; [receipt](convergence/xpo-033-ci.json) |
 | XPO-034 | CI_VERIFIED; main-targeting #50 unmerged | `fea3e10726b435a7ce030763c043ad75721d8be9`, 31/31 workflows; [receipt](convergence/xpo-034-ci.json) |
 | XPO-035 | CI_VERIFIED; main-targeting #52 unmerged | `957105b90e01314e94831d353b8bef578f045fed`, 32/32 workflows; [receipt](convergence/xpo-035-ci.json); native clock bindings remain blocked |
-| XPO-036 | LOCAL_VERIFIED; publication/CI receipt on #53 | [Offline lab](XPO-036.md): eight protocols, exact replay, source commitments and interactive views; browser layout review pending |
-| XPO-037–039 | PLANNED | Begin after a coherent verified Mission II checkpoint if budget permits |
+| XPO-036 | CI_VERIFIED; main-targeting #54 unmerged | `c7e2d9a2ed141c72b060230d2e94d28612d3c3f3`, 33/33 workflows; [receipt](convergence/xpo-036-ci.json); browser review pending |
+| XPO-037 | LOCAL_VERIFIED; publication/CI receipt on #55 | [Canonical graph](XPO-037.md), independent all-pairs and exhaustive cut controls |
+| XPO-038/039 | PLANNED | Incidence/cycle code, then bounded fault localization |
 
 Continuation specification hash:
 `ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.

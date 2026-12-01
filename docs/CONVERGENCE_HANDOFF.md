@@ -53,7 +53,8 @@ PhiGenesis reuse is license/input-contract blocked; inspected PhiChronos/PhiStre
 APIs and frozen PhiOS advisory lack their required recurrence contracts. Dependency
 directories must be clean exact checkouts; no existing user database is used.
 
-XPO-036 is LOCAL_VERIFIED on `research/xpo-036-recurrence-laboratory`, a separate
+XPO-036 is CI_VERIFIED at `c7e2d9a2ed141c72b060230d2e94d28612d3c3f3`,
+[PR #54](https://github.com/MichaelWave369/XiPhiOmega/pull/54), all 33/33 workflows passed. A separate
 direct-to-main candidate carrying unchanged verified XPO-032–035 prerequisites.
 [Contract](XPO-036.md), [phase #53](https://github.com/MichaelWave369/XiPhiOmega/issues/53).
 Its eleven-file offline bundle runs eight producers, independent JS oracles and
@@ -68,8 +69,15 @@ XPO-036 visual/responsive review remain pending. No browser policy was bypassed.
 This is a coherent Mission II research checkpoint with blocked native bindings
 and visual qualification; do not claim a production release or complete native
 integration. No automatic merge. Recheck actual main and every PR before resuming.
-XPO-037–039 remain planned; next executable action is the independently verified
-18-node/39-edge Aegis graph. XPO-040–045 and subsequent Lemma work remain roadmap.
+XPO-036 exact-head receipt: [CI metadata](convergence/xpo-036-ci.json).
+
+XPO-037 is LOCAL_VERIFIED on `research/xpo-037-aegis-graph`, with three exact
+18-vertex/39-edge fixtures and independent Floyd-Warshall/exhaustive-cut checking.
+[Contract](XPO-037.md), [phase #55](https://github.com/MichaelWave369/XiPhiOmega/issues/55).
+Aegis has diameter 3 and vertex/edge connectivity 3; both conventional controls
+have connectivity 4, so no symmetry/optimality claim is made. Six tests pass.
+XPO-038/039 remain planned; next is the incidence/cycle code in this canonical
+edge order. XPO-040–045 and subsequent Lemma work remain roadmap.
 
 Controlling continuation input SHA-256:
 `ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.
