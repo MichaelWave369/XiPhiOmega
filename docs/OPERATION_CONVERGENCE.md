@@ -1,0 +1,156 @@
+# Operation Convergence — controlling roadmap and evidence dashboard
+
+Owner: Michael Wave / PHI369 Labs. [Master tracker #33](https://github.com/MichaelWave369/XiPhiOmega/issues/33).
+Controlling authority: the user's Operation Convergence mission supplied for this
+session. Original input SHA-256:
+`ad39f1d423ef944810d6eeacef10eaec95725a64955487ff968948eb195da63a`.
+The original input and private source communications/artwork are not republished.
+This public register records engineering requirements and candidate boundaries.
+Current explicit human instructions outrank this register. No PR merge is authorized.
+Planned recurrence mathematics was supplied by Jeffrey through Michael; formal
+contracts and code are independent reconstructions, without implied endorsement.
+
+## Verified starting point
+
+Rechecked 2026-11-30 Pacific: main `7a1e89b1437a057f40930c0233fdac605b25f0a1`.
+All 23 workflows at main and all 23 at XPO-026 implementation head
+`fd799d6046d5eb3ea21dcb5c14e9e022a2e2e760` passed. No open PRs preceded this
+initiative. Existing EMET qualification issue #19 remains separate and open.
+Exact prior heads, merges, run URLs and ecosystem revision pins are preserved in
+[baseline.json](convergence/baseline.json). These are observations at the named
+commits, not promises about future CI or upstream changes.
+
+| Phase | Status | PR | Implementation head | Merge commit |
+|---|---|---|---|---|
+| XPO-019 | MERGED | [#25](https://github.com/MichaelWave369/XiPhiOmega/pull/25) | `0135e9a4398e0f12e2c2fea7a986953764b99a28` | `31660b40029660ff3a9f0eac8cd22117d88344fd` |
+| XPO-020 | MERGED | [#26](https://github.com/MichaelWave369/XiPhiOmega/pull/26) | `eec1bf64860c582c015118c0f4853a34f73532d5` | `9ebd3e28710b15cc46a322c28698bc19c8d6e1b3` |
+| XPO-021 | MERGED | [#27](https://github.com/MichaelWave369/XiPhiOmega/pull/27) | `be2ef4ee0bdc7491831267be8efd6e909777350c` | `ebb252cd88a4c4db6e23375a34e13180e88a421c` |
+| XPO-022 | MERGED | [#28](https://github.com/MichaelWave369/XiPhiOmega/pull/28) | `ef673b051405cd9f51e33ef98c677b825347a8fa` | `e286bdc1356a0430d61fb20c6718b97236da6264` |
+| XPO-023 | MERGED | [#29](https://github.com/MichaelWave369/XiPhiOmega/pull/29) | `9f687de7c2a4b727eff17ee8fddeff5b478cc98f` | `b978a2706ea91420745c1534a3bd5d4b171c8c7b` |
+| XPO-024 | MERGED | [#30](https://github.com/MichaelWave369/XiPhiOmega/pull/30) | `ad6c43d9a336894cf4e1919d78f14eaffaeb0463` | `c1006f406a723486b10a264df4d068c11d0fc2e5` |
+| XPO-025 | MERGED | [#31](https://github.com/MichaelWave369/XiPhiOmega/pull/31) | `ba8b0cb790e368721883f7eb94947c48d78f9231` | `3a90d16709a47929b58165efd3619f881d021639` |
+| XPO-026 | MERGED | [#32](https://github.com/MichaelWave369/XiPhiOmega/pull/32) | `fd799d6046d5eb3ea21dcb5c14e9e022a2e2e760` | `7a1e89b1437a057f40930c0233fdac605b25f0a1` |
+| XPO-027 | LOCAL_VERIFIED | [Phase #34](https://github.com/MichaelWave369/XiPhiOmega/issues/34); exact publication receipt on tracker | Candidate branch `research/xpo-027-genesis-laboratory` | Unmerged |
+
+## Active milestone: XPO-027 E0
+
+The smallest coherent next experiment is the offline Genesis laboratory. All eight
+prerequisites are merged. No prior algorithm, interface or test is replaced.
+
+| Requirement | Implementation and verification hook | Candidate status |
+|---|---|---|
+| GEN-01 Execute all eight protocols | `scripts/genesis_lab.py`: fixed producer allowlist | LOCAL_VERIFIED |
+| GEN-02 Use available separate verifiers | Six existing Python oracles; XPO-024 uses bundled XPO-023 baseline | LOCAL_VERIFIED |
+| GEN-03 Deterministic JSON and offline HTML | Canonical artifact/index bytes and tested filter logic; browser layout unverified | LOCAL_VERIFIED with noted UI limit |
+| GEN-04 Hashes, schemas, counts and results | Manifest including source hashes and 420 + 32 records | LOCAL_VERIFIED |
+| GEN-05 Accurate measurement classification | Per-phase evidence kind and explicit timing/file-I/O flags | LOCAL_VERIFIED |
+| GEN-06 Refuse incomplete/malformed/inconsistent input | Strict JSON, bounded regular files, full reference replay | LOCAL_VERIFIED |
+| GEN-07 Reproduction and corruption tests | `tests/test_genesis_lab.py`: all ten tests pass | LOCAL_VERIFIED |
+| GEN-08 Preserve regressions and publish exact-head evidence | 52 prior Python tests, 19 Node suites and nine prior oracles pass; existing workflows intact | LOCAL_VERIFIED; CI pending |
+
+No additional runtime dependencies. No scope or architecture deviation from this
+milestone. Numerical byte reproducibility retains the existing XPO-020 runtime
+dependency; cross-platform identity is not claimed. The two phases without separate
+evidence oracles are explicitly distinguished. Independent human reproduction and
+release qualification remain deferred. See [XPO-027 contract](XPO-027.md).
+
+## Remaining missions in dependency order
+
+All rows below are **PLANNED**. A new phase receives its own issue and scoped PR
+when activated. Dependencies may be CI-verified branches, but must be identified as
+unmerged until a human authorizes merging. No synthetic/native adapter equivalence.
+
+| Mission | Phase | Objective |
+|---|---|---|
+| II | XPO-028 | Modular traversal operators |
+| II | XPO-029 | Exact coupled phase recurrence |
+| II | XPO-030 | Complete state identity contract |
+| II | XPO-031 | Developmental continuity across recurrence |
+| II | XPO-032 | Nested phase synchronization |
+| II | XPO-033 | Operator-based predictive residency |
+| II | XPO-034 | Reversible addressing and historical replay |
+| II | XPO-035 | Cross-system interoperability |
+| II | XPO-036 | Unified Coupled Recurrence Laboratory |
+| III | XPO-037 | Three-ring geometric graph |
+| III | XPO-038 | Graph parity and cycle codes |
+| III | XPO-039 | Syndrome-based fault localization |
+| III | XPO-040 | Distributed erasure recovery |
+| III | XPO-041 | Correlated failures and network partitions |
+| III | XPO-042 | Nested error-correcting domains |
+| III | XPO-043 | Latent topology optimization |
+| III | XPO-044 | Protected weight streaming |
+| III | XPO-045 | Unified Resilience Laboratory |
+| IV | LEMMA-001 | Formal recipe and scene-state contract |
+| IV | LEMMA-002 | Canonical bounded binary encoding |
+| IV | LEMMA-003 | Mathematical instruction interpreter |
+| IV | LEMMA-004 | Exact temporal and phase synchronization |
+| IV | LEMMA-005 | Deterministic frame and scene rendering |
+| IV | LEMMA-006 | Live transport and incremental updates |
+| IV | LEMMA-007 | Checkpoints, packet loss and recovery |
+| IV | LEMMA-008 | Standard video export and benchmarking |
+| IV | LEMMA-009 | Unified mathematical streaming laboratory |
+| V | Versioned adapters | Verify names, licenses, APIs, capability boundaries and native witnesses first |
+
+Mission II requirements: integer `N=12^n`, canonical `N=20736`,
+`a(t)=(a0+k*t) mod N`, `T=N/gcd(N,k)`, operators +1, ±37, ±73 and restricted
++36/+72 controls. Preserve original displacement semantics. Add separate exact
+normalized clocks `(44*t,37*t,7*t) mod 110`, shared denominator 110, relative
+invariant `(structural-displacement) mod 110`, periods 5/110/110. For full-cycle
+operators the combined period is `55*12^n`, canonical 1,140,480. Use bounded exact
+indices, safe cross-runtime representations, exhaustive canonical and minimal
+recurrence checks, forward/reverse witnesses and separate address/phase/memory/
+relationships/lineage identity. Address reversal is not computational reversibility.
+
+Mission III requirements: independently reconstruct 18 vertices, 39 undirected
+edges, central K6, two peripheral six-cycles and radial spokes. Verify GF(2)
+incidence rank 17, length 39, dimension 22, distance 3, single-bit correction and
+detection-only guarantees through two bit errors. Preserve multiple-error
+miscorrections and undetectable cycles. Compare actual costs with replication,
+XOR parity, Reed–Solomon, rings, meshes and matched-budget graph controls.
+Classical graph codes, cryptographic authentication and quantum codes remain separate.
+
+Mission IV requirements: finite declarative, versioned and bounded instructions;
+no arbitrary received code. Source → canonical recipe → binary encoding → exact
+time → transport → decoder → scene → integer/fixed-point raster → video export.
+Version stream IDs, timebases, atlas addresses/operators, independent clocks,
+projection/geometry, palette, initial/checkpoint/delta state, asset references,
+integrity and explicit errors. Test byte-identical reference frames, random access,
+stateful checkpoints, changed operators, missing/duplicate/reordered/corrupt packets,
+unsupported versions and malicious sizes. Benchmark actual payloads including assets,
+initialization, decode/render resources, latency and recovery against identical
+raw/H.264/AV1 visual content with encoder and quality settings disclosed.
+Clarify source terminology before attributing any formal definition to contributors.
+Do not claim general-purpose video compression or physical relativity from a recipe demo.
+
+## Read-only ecosystem audit and decisions
+
+Thirteen exact repository revisions and source entry points were inspected. This
+was source inspection, not execution of those projects or demonstrated native
+integration. See [pinned inventory](convergence/baseline.json).
+
+- PixelForge resolves to `MichaelWave369/parallax-pixelforge`; inspected Runtime Bridge v1.
+- ParaCut resolves to `MichaelWave369/paracut`; inspected render-plan/preset interfaces.
+- `PhiPocketRotator` is not resolved as a standalone repository. PhiStream already
+  contains `phistream/pocketrotor.py`, a bounded tensor cache. Do not duplicate it.
+- PhiStream's inspected module belongs to an inference engine; generic binary
+  scene transport is not an established native capability.
+- PhiChronos's inspected chronology module models assumed Minkowski quotients;
+  it does not establish the exact modular clock API needed for Mission II.
+- FramefieldStudio already provides a bounded local WebM handoff with byte hashes.
+  Reuse should be evaluated before inventing another media handoff format.
+- PhiGenesis's pinned tree has no detected license or `LICENSE` file. Clarify
+  reuse terms before incorporating its code. Other inspected repositories report MIT.
+- Existing XiPhiOmega XPO-002/003/005/008/018 and EMET cross-repository witnesses
+  overlap transport, address, replay and orchestration requirements. Inspect and
+  reuse their applicable contracts before a new module or repository.
+
+No live external services, production changes, autonomous authority grants or
+new repositories are part of XPO-027. No independently reproduced status is claimed.
+Use PLANNED, IMPLEMENTED, LOCAL_VERIFIED, CI_VERIFIED, MERGED,
+INDEPENDENTLY_REPRODUCED and BLOCKED only with supporting evidence.
+
+## Continuity
+
+[Session handoff](CONVERGENCE_HANDOFF.md) records reproduction, failures,
+publication pins, open dependencies and the next executable action. Remote
+issue/PR receipts can record the final commit without a self-referential source commit.
