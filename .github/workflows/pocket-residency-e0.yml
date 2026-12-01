@@ -1,0 +1,23 @@
+name: XPO-025 pocket residency
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  pocket-residency:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tests/test_pocket_residency.py
+      - run: python3 scripts/pocket_residency_lab.py > pocket-residency.json
+      - run: python3 scripts/verify_pocket_residency.py < pocket-residency.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-025-pocket-residency
+          path: pocket-residency.json
+          if-no-files-found: error
