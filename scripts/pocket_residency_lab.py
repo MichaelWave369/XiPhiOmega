@@ -1,0 +1,7 @@
+import json
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from src.pocket_residency import experiment
+if __name__=="__main__":
+    print(json.dumps(experiment(),sort_keys=True,allow_nan=False))
