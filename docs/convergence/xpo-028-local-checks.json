@@ -1,0 +1,75 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "candidate": "XPO-028 E0",
+  "status": "LOCAL_VERIFIED",
+  "prerequisite_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+  "prerequisite_merged": false,
+  "prerequisite_ci_workflows_passed": 24,
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "tests/test_modular_traversal.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "summary": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.746s\n\nOK\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/modular-traversal-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "c5fc2bf5b7b494778f58d551ab11978f875226bbf87b13570b69bbd2a1ae9199",
+      "summary": "XPO-028: seven exhaustive walks; 448 period cases; 128 canonical Python/JS exchanges; reverse, huge-index and refusal controls passed\n"
+    },
+    {
+      "command": [
+        "python3",
+        "tests/test_weight_streaming.py"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "summary": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.964s\n\nOK\n"
+    }
+  ],
+  "evidence": {
+    "sha256": "543e9208efa50d7936771e423cfd08b94960f71358a18d8580314b9b032bfa14",
+    "bytes": 110807,
+    "verification": "verified 448 atlas/operator cases; 7 exhaustive canonical walks; 14 large-index samples",
+    "case_counts": {
+      "atlas_operator": 448,
+      "exhaustive_canonical_walks": 7,
+      "huge_signed_index": 14
+    }
+  },
+  "source_hashes": [
+    {
+      "path": "src/modular_traversal.py",
+      "sha256": "38922a1dd377ce277ee30902c759c816b55c906a1f6a41e524cf4a6d4462cf72"
+    },
+    {
+      "path": "src/modular-traversal.mjs",
+      "sha256": "76584b0fe8d78eceedea18449c8dedffefd698d2977ef7917ac57c38864949e8"
+    },
+    {
+      "path": "scripts/modular_traversal_bridge.py",
+      "sha256": "5c9344c393f7ce0a3a4dbb3316a1cb18734809a52f30273e8f40f576101edb0f"
+    },
+    {
+      "path": "scripts/modular_traversal_lab.py",
+      "sha256": "ce546493a7a93cb2aa67627b6dadefd77a1beab6eee9ad56d02d1f6923b38ba7"
+    },
+    {
+      "path": "scripts/verify_modular_traversal.mjs",
+      "sha256": "bb9aaa177a7ad264c674d0edf567144324a527d4d1692fa4beb7638ce292b9c6"
+    }
+  ],
+  "new_dependencies": [],
+  "deviations": [],
+  "mocks": [],
+  "independent_maintainer_reproduction": false,
+  "release_authority": "human; no merge authorization",
+  "next_phase": "XPO-029 remains PLANNED"
+}

@@ -1,0 +1,28 @@
+name: XPO-028 exact modular traversal
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  traversal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tests/test_modular_traversal.py
+      - run: node tests/modular-traversal-conformance.mjs
+      - run: python3 scripts/modular_traversal_lab.py > traversal.json
+      - run: node scripts/verify_modular_traversal.mjs < traversal.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-028-modular-traversal
+          path: traversal.json
+          if-no-files-found: error
