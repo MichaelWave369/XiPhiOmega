@@ -1,0 +1,28 @@
+name: XPO-029 exact coupled phase
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  coupled-phase:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tests/test_coupled_phase.py
+      - run: node tests/coupled-phase-conformance.mjs
+      - run: python3 scripts/coupled_phase_lab.py > coupled-phase.json
+      - run: node scripts/verify_coupled_phase.mjs < coupled-phase.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-029-coupled-phase
+          path: coupled-phase.json
+          if-no-files-found: error

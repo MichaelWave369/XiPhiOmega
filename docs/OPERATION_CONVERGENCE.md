@@ -166,3 +166,7 @@ INDEPENDENTLY_REPRODUCED and BLOCKED only with supporting evidence.
 [Session handoff](CONVERGENCE_HANDOFF.md) records reproduction, failures,
 publication pins, open dependencies and the next executable action. Remote
 issue/PR receipts can record the final commit without a self-referential source commit.
+
+## XPO-029 continuation checkpoint
+
+XPO-028 #37 exact head `655f6b6baea5e6ea197039906b2225f8d8bfa830` independently rechecked: 25/25 workflows passed; #35 remains draft with 24/24 passed. Both unmerged. XPO-029 candidate is stacked on #37 and tracked in #38. [Phase contract](XPO-029.md). This supersedes earlier next-action/status text for XPO-028. XPO-029 implementation/CI receipts belong on the tracker and PR, not a self-referential commit. No browser layout witness or merge authorization. Next after successful verification: XPO-030 complete state identity. Reproduction commands are in the phase contract.
