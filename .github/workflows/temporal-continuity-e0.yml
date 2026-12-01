@@ -1,0 +1,24 @@
+name: XPO-024 temporal continuity
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  temporal-continuity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tests/test_temporal_continuity.py
+      - run: python3 scripts/nested_activation_lab.py > nested-activation.json
+      - run: python3 scripts/temporal_continuity_lab.py > temporal-continuity.json
+      - run: python3 scripts/verify_temporal_continuity.py nested-activation.json < temporal-continuity.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-024-temporal-continuity
+          path: temporal-continuity.json
+          if-no-files-found: error
