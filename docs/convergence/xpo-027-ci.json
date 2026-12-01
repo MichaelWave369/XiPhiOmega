@@ -1,0 +1,297 @@
+{
+  "schema": "xpo.convergence.ci-receipt.v1",
+  "phase": "XPO-027",
+  "status": "CI_VERIFIED",
+  "pr": "https://github.com/MichaelWave369/XiPhiOmega/pull/35",
+  "implementation_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+  "merged": false,
+  "workflows": [
+    {
+      "id": 46554872696,
+      "name": "XPO-020 weighted domain",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872696"
+    },
+    {
+      "id": 46554872598,
+      "name": "XPO-019 activation mesh",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872598"
+    },
+    {
+      "id": 46554872459,
+      "name": "XPO-022 identity inheritance",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872459"
+    },
+    {
+      "id": 46554872713,
+      "name": "XPO-026 weight streaming",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872713"
+    },
+    {
+      "id": 46554872673,
+      "name": "XPO-012 Nested E0",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872673"
+    },
+    {
+      "id": 46554872763,
+      "name": "XPO-011 Gates E0",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872763"
+    },
+    {
+      "id": 46554872530,
+      "name": "XPO-016 EMET Provenance E0",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872530"
+    },
+    {
+      "id": 46554872528,
+      "name": "XPO-014 Shevirah E0",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872528"
+    },
+    {
+      "id": 46554872663,
+      "name": "EMET semantic continuity E5",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872663"
+    },
+    {
+      "id": 46554872723,
+      "name": "EMET fragmentation recovery E6",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872723"
+    },
+    {
+      "id": 46554872505,
+      "name": "EMET independent lineage E4",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872505"
+    },
+    {
+      "id": 46554872660,
+      "name": "XPO-025 pocket residency",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872660"
+    },
+    {
+      "id": 46554872508,
+      "name": "XPO-021 reciprocal mesh",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872508"
+    },
+    {
+      "id": 46554872684,
+      "name": "XPO-013 Resonance E0",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872684"
+    },
+    {
+      "id": 46554872540,
+      "name": "XPO-018 EMET Laboratory E0",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872540"
+    },
+    {
+      "id": 46554872706,
+      "name": "XPO-010 EMET E0",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872706"
+    },
+    {
+      "id": 46554872592,
+      "name": "XPO-015 Tikkun E0",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872592"
+    },
+    {
+      "id": 46554872586,
+      "name": "XPO conformance",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872586"
+    },
+    {
+      "id": 46554872732,
+      "name": "XPO-024 temporal continuity",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872732"
+    },
+    {
+      "id": 46554872883,
+      "name": "XPO-017 EMET Interop E0",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872883"
+    },
+    {
+      "id": 46554872578,
+      "name": "EMET ecosystem verification E8",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872578"
+    },
+    {
+      "id": 46554872729,
+      "name": "EMET Embodiment E1 portability",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872729"
+    },
+    {
+      "id": 46554872652,
+      "name": "XPO-023 nested activation",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872652"
+    },
+    {
+      "id": 46554872694,
+      "name": "XPO-027 Recursive Genesis laboratory",
+      "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46554872694"
+    }
+  ],
+  "dedicated_jobs": [
+    {
+      "id": 142327297812,
+      "name": "laboratory",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46554872694,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run python3 tests/test_genesis_lab.py",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run python3 scripts/genesis_lab.py generate genesis-output",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run python3 scripts/genesis_lab.py check genesis-output",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15443072097,
+      "name": "xpo-027-recursive-genesis-laboratory",
+      "size_in_bytes": 1403929,
+      "url": "https://api.github.com/repos/MichaelWave369/XiPhiOmega/actions/artifacts/15443072097",
+      "archive_download_url": "https://api.github.com/repos/MichaelWave369/XiPhiOmega/actions/artifacts/15443072097/zip",
+      "expired": false,
+      "created_at": "2026-12-01T01:42:09Z",
+      "expires_at": "2027-03-01T01:37:57Z",
+      "updated_at": "2026-12-01T01:42:09Z",
+      "digest": "sha256:622e7a6eb0209c976419d0261dbb7d1b6cac7575c396cb2bfc3dfc4add204c03",
+      "workflow_run": {
+        "id": 46554872694,
+        "repository_id": 1472670488,
+        "head_repository_id": 1472670488,
+        "head_branch": "research/xpo-027-genesis-laboratory",
+        "head_sha": "5496fc20d8e7d1c369f9f5ae4db46db374089817"
+      }
+    }
+  ],
+  "artifact_archive_independently_downloaded": false,
+  "independent_maintainer_reproduction": false
+}

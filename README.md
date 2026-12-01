@@ -105,3 +105,9 @@ python3 scripts/genesis_lab.py check genesis-output
 Open `genesis-output/report.html`. See the [Operation Convergence dashboard](docs/OPERATION_CONVERGENCE.md)
 for the verified baseline, remaining recurrence/resilience/lemma-stream research
 and source audit, or the [session handoff](docs/CONVERGENCE_HANDOFF.md) to resume.
+
+[XPO-028](docs/XPO-028.md) starts the Coupled Recurrence ladder with exact bounded
+modular traversal, canonical decimal strings and independent Python/JavaScript
+conformance. Run `python3 tests/test_modular_traversal.py` and
+`node tests/modular-traversal-conformance.mjs`. Normalized phase clocks remain
+the next phase; existing address and displacement meanings are preserved.
