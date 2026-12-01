@@ -1,0 +1,27 @@
+name: XPO-041 correlated failures and partitions
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  partitions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_aegis_partitions.py
+      - run: python3 scripts/aegis_partitions_lab.py > aegis-partitions.json
+      - run: node scripts/verify_aegis_partitions.mjs < aegis-partitions.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-041-aegis-partitions
+          path: aegis-partitions.json
+          if-no-files-found: error
