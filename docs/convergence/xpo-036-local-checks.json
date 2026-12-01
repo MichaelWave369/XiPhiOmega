@@ -1,0 +1,93 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "phase": "XPO-036",
+  "status": "LOCAL_VERIFIED",
+  "verified_parent": "957105b90e01314e94831d353b8bef578f045fed",
+  "parent_workflows_passed": 32,
+  "main_snapshot": "768505c69b5f2d4556221c02665ab515ea23c576",
+  "tests": {
+    "python_integration": 6,
+    "focused_protocol_suites": 8,
+    "independent_js_protocol_oracles": 8,
+    "production_js_conformance_suites": 2,
+    "report_math_scenes": 168,
+    "report_control_cost_views": 176,
+    "two_identical_generations": true,
+    "fresh_generation_and_check": true,
+    "self_consistently_rehashed_fabrication_rejected": true
+  },
+  "bundle": {
+    "files": [
+      {
+        "name": "XPO-028.json",
+        "bytes": 110807,
+        "sha256": "543e9208efa50d7936771e423cfd08b94960f71358a18d8580314b9b032bfa14"
+      },
+      {
+        "name": "XPO-029.json",
+        "bytes": 362132,
+        "sha256": "e39517240fd480915cf52434fcb28f511287e56d99f00e28a3f46c72bc29dc07"
+      },
+      {
+        "name": "XPO-030.json",
+        "bytes": 480447,
+        "sha256": "02c410ede73b90374b11ddb4f880482d077ac0198c6e270f0032bf0c1138319f"
+      },
+      {
+        "name": "XPO-031.json",
+        "bytes": 549586,
+        "sha256": "8e74cb70044e1142b5809ced9a4d996f4e3e60626c345144da2fdd27e009b22d"
+      },
+      {
+        "name": "XPO-032.json",
+        "bytes": 87629,
+        "sha256": "53b30f673bc73618c143d2248bc0a6de4784458a2abd0c43f3a4f93504766e0b"
+      },
+      {
+        "name": "XPO-033.json",
+        "bytes": 5562500,
+        "sha256": "fcff5a80b22949bf8200a986520b2949eef74dbc6841dc2bdb4e9c7225329e15"
+      },
+      {
+        "name": "XPO-034.json",
+        "bytes": 839600,
+        "sha256": "d3cec167ef12645ae469e0009adf96fd2ffb3cb2819dd02f510d25ffc63114cc"
+      },
+      {
+        "name": "XPO-035.json",
+        "bytes": 18234,
+        "sha256": "896a86d93e56d9603f59aac8e32e14168ac5a1b81f31fc6d2169f0b51a1e69cc"
+      },
+      {
+        "name": "index.json",
+        "bytes": 21704,
+        "sha256": "54b54247ddf02f4c94033f9194147e1171cfac320d0eb0aa49f89d5ee944f6bc"
+      },
+      {
+        "name": "report.html",
+        "bytes": 363043,
+        "sha256": "a192ab5357fbd41e70190a5a89c6585ee0f607447867e99dfc5c532a55fca5bc"
+      },
+      {
+        "name": "summary.json",
+        "bytes": 341087,
+        "sha256": "dc7e68655ecb0a6c8ff5813e19fbf612cf7562c7eace903bdf745baa876fc6ad"
+      }
+    ],
+    "source_commitments": 139
+  },
+  "browser": {
+    "layout_verified": false,
+    "xpo027_layout_verified": false,
+    "reason": "Cloud browser cannot reach workspace report; local Chromium wrapper lacks executable. No policy bypass attempted.",
+    "embedded_script_test": "Small DOM fixture; functional wiring only, not browser layout"
+  },
+  "native_clock_execution": false,
+  "independent_maintainer_reproduction": false,
+  "blocked_bindings": [
+    "PhiGenesis license/input contract",
+    "PhiChronos exact recurrence ingress",
+    "PhiStream recurrence transport",
+    "PhiOS new advisory contract"
+  ]
+}

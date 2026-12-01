@@ -18,8 +18,8 @@ head `f14e888918f2a3416dcb46c6a4605b01643f2ce6`, targeting main directly and
 unmerged at this snapshot. All 29 workflows passed. Six Python tests and the independent JS oracle pass:
 36 snapshots, 60 exhaustive small alignment cases and four canonical/static/
 incompatible controls. [Contract](XPO-032.md), [phase #45](https://github.com/MichaelWave369/XiPhiOmega/issues/45).
-The final exact published SHA, CI and artifact receipt will be recorded on #45
-and master #33 without changing the tested commit solely to name itself.
+Its exact published SHA, CI and artifact receipt are recorded on #45 and master
+#33 without changing the tested commit solely to name itself.
 
 XPO-033 is CI_VERIFIED at `8368cdd09000a6571ddf0e040dbc68e7c69de1ed`, [PR #48](https://github.com/MichaelWave369/XiPhiOmega/pull/48),
 all 30/30 workflows passed. It carries the
@@ -41,19 +41,35 @@ checkpoint/head commitments. [Contract](XPO-034.md), [phase #49](https://github.
 XPO-033's CI receipt is [here](convergence/xpo-033-ci.json). Neither feature branch
 is assumed to be integrated into main; recheck merge state before continuing.
 
-XPO-035 is LOCAL_VERIFIED on `research/xpo-035-recurrence-interop`, with a separate
-direct-to-main PR carrying unchanged verified prerequisites. Five tests and an
-independent JS oracle pass. Actual clean pinned MIT-source calls cover six opaque
-PhiMemory9 storage/transfer/cold-reopen packets, six simulated-metadata native
-PocketMesh routes, two native Altermath bit round trips, and six native PhiOS
+XPO-035 is CI_VERIFIED at `957105b90e01314e94831d353b8bef578f045fed`,
+[PR #52](https://github.com/MichaelWave369/XiPhiOmega/pull/52), all 32/32 workflows
+passed. Five tests and the independent JS oracle pass. Actual clean pinned MIT-source
+calls cover six opaque PhiMemory9 storage/transfer/cold-reopen packets, six simulated-metadata
+native PocketMesh routes, two native Altermath bit round trips, and six native PhiOS
 unsupported-packet refusals. [Audit](convergence/xpo-035-audit.json), [contract](XPO-035.md),
-[phase #51](https://github.com/MichaelWave369/XiPhiOmega/issues/51).
-Native clock execution remains unestablished. PhiGenesis reuse is license-blocked;
-the inspected PhiChronos/PhiStream APIs and frozen PhiOS advisory lack the required
-recurrence contract. Do not describe these as native clock integrations. Dependency
+[phase #51](https://github.com/MichaelWave369/XiPhiOmega/issues/51),
+[CI receipt](convergence/xpo-035-ci.json). Native clock execution remains unestablished.
+PhiGenesis reuse is license/input-contract blocked; inspected PhiChronos/PhiStream
+APIs and frozen PhiOS advisory lack their required recurrence contracts. Dependency
 directories must be clean exact checkouts; no existing user database is used.
-XPO-034 CI metadata: [receipt](convergence/xpo-034-ci.json). Next: XPO-036 offline
-laboratory covering all eight XPO-028–035 experiments, including visible blockers.
+
+XPO-036 is LOCAL_VERIFIED on `research/xpo-036-recurrence-laboratory`, a separate
+direct-to-main candidate carrying unchanged verified XPO-032–035 prerequisites.
+[Contract](XPO-036.md), [phase #53](https://github.com/MichaelWave369/XiPhiOmega/issues/53).
+Its eleven-file offline bundle runs eight producers, independent JS oracles and
+focused suites, then regenerates each protocol byte-for-byte. Index, summary and
+standalone report retain source/evidence commitments and all native blockers.
+Six integration tests include missing/altered/source-drift and internally rehashed
+fabrication controls. Embedded report controls and 168 exact mathematical scenes
+are executable tests, not a browser layout witness. The cloud browser could not
+reach this workspace and the local Chromium binary is absent. Both XPO-027 and
+XPO-036 visual/responsive review remain pending. No browser policy was bypassed.
+
+This is a coherent Mission II research checkpoint with blocked native bindings
+and visual qualification; do not claim a production release or complete native
+integration. No automatic merge. Recheck actual main and every PR before resuming.
+XPO-037–039 remain planned; next executable action is the independently verified
+18-node/39-edge Aegis graph. XPO-040–045 and subsequent Lemma work remain roadmap.
 
 Controlling continuation input SHA-256:
 `ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.
