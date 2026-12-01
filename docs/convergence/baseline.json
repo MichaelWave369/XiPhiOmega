@@ -1,0 +1,373 @@
+{
+  "schema": "xpo.convergence.baseline.v1",
+  "observed_date_pacific": "2026-11-30",
+  "repository": "MichaelWave369/XiPhiOmega",
+  "baseline_commit": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+  "license": "MIT",
+  "open_prs": [],
+  "open_issues_before_initiative": [
+    19
+  ],
+  "workflows": [
+    {
+      "id": 46550151556,
+      "name": "EMET semantic continuity E5",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151556"
+    },
+    {
+      "id": 46550151626,
+      "name": "XPO-014 Shevirah E0",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151626"
+    },
+    {
+      "id": 46550151253,
+      "name": "XPO-010 EMET E0",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151253"
+    },
+    {
+      "id": 46550151565,
+      "name": "XPO-020 weighted domain",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151565"
+    },
+    {
+      "id": 46550151421,
+      "name": "XPO conformance",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151421"
+    },
+    {
+      "id": 46550151473,
+      "name": "XPO-012 Nested E0",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151473"
+    },
+    {
+      "id": 46550151795,
+      "name": "XPO-021 reciprocal mesh",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151795"
+    },
+    {
+      "id": 46550151260,
+      "name": "XPO-015 Tikkun E0",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151260"
+    },
+    {
+      "id": 46550151577,
+      "name": "XPO-019 activation mesh",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151577"
+    },
+    {
+      "id": 46550151580,
+      "name": "XPO-016 EMET Provenance E0",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151580"
+    },
+    {
+      "id": 46550151234,
+      "name": "XPO-017 EMET Interop E0",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151234"
+    },
+    {
+      "id": 46550151367,
+      "name": "EMET independent lineage E4",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151367"
+    },
+    {
+      "id": 46550151757,
+      "name": "XPO-011 Gates E0",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151757"
+    },
+    {
+      "id": 46550151346,
+      "name": "XPO-026 weight streaming",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151346"
+    },
+    {
+      "id": 46550151452,
+      "name": "EMET fragmentation recovery E6",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151452"
+    },
+    {
+      "id": 46550151343,
+      "name": "XPO-013 Resonance E0",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151343"
+    },
+    {
+      "id": 46550151718,
+      "name": "XPO-025 pocket residency",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151718"
+    },
+    {
+      "id": 46550151658,
+      "name": "XPO-018 EMET Laboratory E0",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151658"
+    },
+    {
+      "id": 46550152095,
+      "name": "XPO-022 identity inheritance",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550152095"
+    },
+    {
+      "id": 46550151447,
+      "name": "XPO-023 nested activation",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151447"
+    },
+    {
+      "id": 46550151898,
+      "name": "EMET ecosystem verification E8",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151898"
+    },
+    {
+      "id": 46550151664,
+      "name": "XPO-024 temporal continuity",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151664"
+    },
+    {
+      "id": 46550151347,
+      "name": "EMET Embodiment E1 portability",
+      "head_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "conclusion": "success",
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/actions/runs/46550151347"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "XPO-019",
+      "pr": 25,
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/pull/25",
+      "branch": "research/xpo-019-activation-mesh",
+      "implementation_sha": "0135e9a4398e0f12e2c2fea7a986953764b99a28",
+      "merge_sha": "31660b40029660ff3a9f0eac8cd22117d88344fd",
+      "merged_at": "2026-11-30T22:49:31Z",
+      "status": "MERGED",
+      "ci_total": 16,
+      "ci_success": 16
+    },
+    {
+      "phase": "XPO-020",
+      "pr": 26,
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/pull/26",
+      "branch": "research/xpo-020-weighted-domain",
+      "implementation_sha": "eec1bf64860c582c015118c0f4853a34f73532d5",
+      "merge_sha": "9ebd3e28710b15cc46a322c28698bc19c8d6e1b3",
+      "merged_at": "2026-11-30T23:10:53Z",
+      "status": "MERGED",
+      "ci_total": 17,
+      "ci_success": 17
+    },
+    {
+      "phase": "XPO-021",
+      "pr": 27,
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/pull/27",
+      "branch": "research/xpo-021-reciprocal-mesh",
+      "implementation_sha": "be2ef4ee0bdc7491831267be8efd6e909777350c",
+      "merge_sha": "ebb252cd88a4c4db6e23375a34e13180e88a421c",
+      "merged_at": "2026-11-30T23:27:51Z",
+      "status": "MERGED",
+      "ci_total": 18,
+      "ci_success": 18
+    },
+    {
+      "phase": "XPO-022",
+      "pr": 28,
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/pull/28",
+      "branch": "research/xpo-022-identity-inheritance",
+      "implementation_sha": "ef673b051405cd9f51e33ef98c677b825347a8fa",
+      "merge_sha": "e286bdc1356a0430d61fb20c6718b97236da6264",
+      "merged_at": "2026-11-30T23:46:13Z",
+      "status": "MERGED",
+      "ci_total": 19,
+      "ci_success": 19
+    },
+    {
+      "phase": "XPO-023",
+      "pr": 29,
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/pull/29",
+      "branch": "research/xpo-023-nested-activation",
+      "implementation_sha": "9f687de7c2a4b727eff17ee8fddeff5b478cc98f",
+      "merge_sha": "b978a2706ea91420745c1534a3bd5d4b171c8c7b",
+      "merged_at": "2026-12-01T00:00:04Z",
+      "status": "MERGED",
+      "ci_total": 20,
+      "ci_success": 20
+    },
+    {
+      "phase": "XPO-024",
+      "pr": 30,
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/pull/30",
+      "branch": "research/xpo-024-temporal-continuity",
+      "implementation_sha": "ad6c43d9a336894cf4e1919d78f14eaffaeb0463",
+      "merge_sha": "c1006f406a723486b10a264df4d068c11d0fc2e5",
+      "merged_at": "2026-12-01T00:09:28Z",
+      "status": "MERGED",
+      "ci_total": 21,
+      "ci_success": 21
+    },
+    {
+      "phase": "XPO-025",
+      "pr": 31,
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/pull/31",
+      "branch": "research/xpo-025-pocket-residency",
+      "implementation_sha": "ba8b0cb790e368721883f7eb94947c48d78f9231",
+      "merge_sha": "3a90d16709a47929b58165efd3619f881d021639",
+      "merged_at": "2026-12-01T00:39:53Z",
+      "status": "MERGED",
+      "ci_total": 22,
+      "ci_success": 22
+    },
+    {
+      "phase": "XPO-026",
+      "pr": 32,
+      "url": "https://github.com/MichaelWave369/XiPhiOmega/pull/32",
+      "branch": "research/xpo-026-weight-streaming",
+      "implementation_sha": "fd799d6046d5eb3ea21dcb5c14e9e022a2e2e760",
+      "merge_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+      "merged_at": "2026-12-01T01:02:39Z",
+      "status": "MERGED",
+      "ci_total": 23,
+      "ci_success": 23
+    }
+  ],
+  "ecosystem": [
+    {
+      "repository": "MichaelWave369/Altermath",
+      "revision": "919f3ec1fedb0f447d8bbec56cf9bccb7a4eecc8",
+      "license": "MIT",
+      "source_inspected": "src/chronos-phase.mjs",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/NBGPocketMesh",
+      "revision": "7912d5bab40effb621906833f0ab83bad511018f",
+      "license": "MIT",
+      "source_inspected": "src/router.mjs",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/PhiGenesis",
+      "revision": "e5996fd680ad39f051f31659a20f8d546f1c0991",
+      "license": "NOASSERTION",
+      "source_inspected": "runtime/cycle3/continuity.mjs",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/PhiMemory9",
+      "revision": "d6e5ab1bead458d9af37636d2e81782bf4314276",
+      "license": "MIT",
+      "source_inspected": "src/phimemory9/living_store.py",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/PhiStream",
+      "revision": "3dbffe98092bb17843c6ed3d4ff6b129c71a7436",
+      "license": "MIT",
+      "source_inspected": "phistream/pocketrotor.py",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/PhiChronos",
+      "revision": "150af447c007ff9411492cc1c8333675d53628be",
+      "license": "MIT",
+      "source_inspected": "src/phichronos/chronology.py",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/PhiDote",
+      "revision": "dca69102efb1c8116f7edc1b4d7e76b78a62c435",
+      "license": "MIT",
+      "source_inspected": "src/artifact.rs",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/FramefieldStudio",
+      "revision": "527e5b64171ad23252b41e9ec77522a9be8e2a70",
+      "license": "MIT",
+      "source_inspected": "src/webmHandoff.js",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/paracut",
+      "revision": "8f3ae1f39f26fe17f82e2d7834171e87ba5e5ebf",
+      "license": "MIT",
+      "source_inspected": "packages/render-core/src/index.ts",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/PhiMatrix",
+      "revision": "fdd024118c0daf92f146c99204e8a8ef71a737f5",
+      "license": "MIT",
+      "source_inspected": "src/lifecycle/checkpoint.rs",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/PhiOS",
+      "revision": "60c7fa5917ba42db7eabcb49849d81843885a583",
+      "license": "MIT",
+      "source_inspected": "phios/emet_integrity_advisory.py",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/PhiNomadHAHS",
+      "revision": "dc73c2dca836161ba6658dce52a8f0a019949877",
+      "license": "MIT",
+      "source_inspected": "src/geometry.mjs",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    },
+    {
+      "repository": "MichaelWave369/parallax-pixelforge",
+      "revision": "4771ca3b4cbeda5f3b10a3f443f41c98c2bef346",
+      "license": "MIT",
+      "source_inspected": "runtime/core-v1.js",
+      "source_scope": "Read-only source inspection; candidate relationship only; no tests or adapter executed"
+    }
+  ],
+  "name_findings": {
+    "PixelForge": "MichaelWave369/parallax-pixelforge",
+    "ParaCut": "MichaelWave369/paracut",
+    "PhiPocketRotator": "Exact standalone repository not resolved; inspected PhiStream/phistream/pocketrotor.py. Do not create a duplicate or assert a rename.",
+    "PhiChronos": "Educational relativity/quotient models inspected, not a verified modular phase-clock synchronization API.",
+    "PhiGenesis_license": "No LICENSE file or detected repository license at pinned revision; clarify before code reuse."
+  },
+  "independent_maintainer_reproduction": false
+}

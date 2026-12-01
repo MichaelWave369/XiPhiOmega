@@ -1,0 +1,328 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "candidate": "XPO-027 E0",
+  "status": "LOCAL_VERIFIED",
+  "baseline_sha": "7a1e89b1437a057f40930c0233fdac605b25f0a1",
+  "runtime": {
+    "python": "3.12.14",
+    "node": "v24.22.3",
+    "openssl": "3.5.9"
+  },
+  "prior_python": {
+    "suite_files": 8,
+    "tests": 52,
+    "exit_code": 0
+  },
+  "prior_node": [
+    {
+      "command": [
+        "node",
+        "tests/address-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.602,
+      "stdout_sha256": "823538a9244191c725505aa54bc4d69810b26d5ce1f15bd881ab538a4b6fb06e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/authority-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.239,
+      "stdout_sha256": "498e9b58fddd553656a472d5513024801363ea90af0e3e1f737d217a8fcbbc9f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/capsule-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.281,
+      "stdout_sha256": "fec548a73b1538665168b439706690524e231369285615470b85526a80793e38",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.177,
+      "stdout_sha256": "88e9ee86f8d2e34a575f8be881e3ad7e1f1e375710247bded369cd57a2ff6a36",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/emet-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.075,
+      "stdout_sha256": "7d39bee843898be2cea53b189aaa53e9feef18a69a285b471f8e87e8ee7d892c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/emet-lineage-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.118,
+      "stdout_sha256": "e01bcaef27a20311879454b98fc4a25c0e61a8097e7f98cbcc832505dd52e85e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/emet-provenance-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.145,
+      "stdout_sha256": "532f4ba046c5b516a63384e747cad8f89b9f606faf04014f406213ac565e020a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/emet-recovery-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.159,
+      "stdout_sha256": "d0d456b239eef787fd276ade3d0f7b3f5696a6f697544d5d944e203831acf924",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/emet-semantic-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.326,
+      "stdout_sha256": "398fb20f02119ccb10c0a7026448fc7811e57037c643315f10200a19ca6bf7e7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/evidence-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.051,
+      "stdout_sha256": "9ce49657fadd8ef0c99375c3df974543732819fb426b59bf3265193f440e2fc4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/gates-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.203,
+      "stdout_sha256": "ca42cbcdb76277793d19710c7a2f11a9f454b7c91d0a9c00c956f702634d65d5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/interop-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.092,
+      "stdout_sha256": "fc5815c8637f9b87e425bdc62e26b116e9591db3eaa08046e2ea567bed668381",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/journal-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.488,
+      "stdout_sha256": "b2fa5a360b9dc7201e69c464770872693bf148b6094de2fe0ff8ccff8e014e4d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/nested-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.146,
+      "stdout_sha256": "c7ce8857fe51595253becb696fba9d75acc09919c34b0f7d09c5ec01db006868",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/resonance-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.096,
+      "stdout_sha256": "275a3ed329913f4491feb0d7477fbc464550bc08e313c572aba02dfda09dfd05",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/semantic-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.201,
+      "stdout_sha256": "c69d84f2d4378ebfd00923d00e2ce21e6f6ed0860aa777c151cc9b72ba7cee14",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/shevirah-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.086,
+      "stdout_sha256": "b4bbebe580ff417b19ff166fcfec1faba2d25b7adc47c8b284154fdf2c63391e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/tikkun-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.091,
+      "stdout_sha256": "d717d7991f8e57051fc68f839ce16d56b06b0513025af59029abe2bb5e8e2126",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "node",
+        "tests/topology-conformance.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.002,
+      "stdout_sha256": "fb6310d88298cec3f1d2c447c1c41563c40f775cd73d1a0a1e07f83cc0e36fbb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "prior_oracles": [
+    {
+      "oracle": "verify_gates",
+      "exit_code": 0,
+      "summary": "Python oracle: 36 cases, 24948 updates verified\n"
+    },
+    {
+      "oracle": "verify_nested",
+      "exit_code": 0,
+      "summary": "Python oracle: 9 trials, 3375 attempts, 1 causal collision verified\n"
+    },
+    {
+      "oracle": "verify_resonance",
+      "exit_code": 0,
+      "summary": "Python RK4 oracle: 9 trials, 2601 checkpoints; maximum state error 6.52e-11\n"
+    },
+    {
+      "oracle": "verify_shevirah",
+      "exit_code": 0,
+      "summary": "Python oracle: 9 trials, 3510 requests, 27 topology checkpoints and corruption fixture verified\n"
+    },
+    {
+      "oracle": "verify_tikkun",
+      "exit_code": 0,
+      "summary": "Python oracle: 30 cases; 15 successful reconciliations/recoveries and 15 refusals verified\n"
+    },
+    {
+      "oracle": "verify_emet_provenance",
+      "exit_code": 0,
+      "summary": "OpenSSL/Python oracle: 51 cases, 6 accepted and 45 intentional refusals verified\n"
+    },
+    {
+      "oracle": "verify_emet_lineage",
+      "exit_code": 0,
+      "summary": "Python oracle: nine ancestry records independently checked; six JS refusal outcomes recorded\n"
+    },
+    {
+      "oracle": "verify_emet_recovery",
+      "exit_code": 0,
+      "summary": "Python oracle: 9 recovered native journals independently checked; 22 JS refusal outcomes recorded\n"
+    },
+    {
+      "oracle": "verify_emet_semantic",
+      "exit_code": 0,
+      "summary": "Python oracle: 7680 finite claim records verified; nine JS refusal outcomes recorded\n"
+    }
+  ],
+  "new_integration": {
+    "command": [
+      "python3",
+      "tests/test_genesis_lab.py"
+    ],
+    "tests": 10,
+    "exit_code": 0,
+    "elapsed_seconds": 173.751,
+    "repeat_generations_byte_identical": true
+  },
+  "fresh_generate": {
+    "command": [
+      "python3",
+      "scripts/genesis_lab.py",
+      "generate",
+      "genesis-output"
+    ],
+    "exit_code": 0
+  },
+  "fresh_check": {
+    "command": [
+      "python3",
+      "scripts/genesis_lab.py",
+      "check",
+      "genesis-output"
+    ],
+    "exit_code": 0
+  },
+  "bundle": {
+    "files": 10,
+    "bytes": 18090033,
+    "index_sha256": "d901215ffeb63a482caddbf37cf1b5c184f3a7d44d77543be7c3306539505dff",
+    "case_counts": {
+      "experiment": 420,
+      "quadrature": 32
+    }
+  },
+  "preserved_failures": [
+    {
+      "test": "initial Node broad invocation",
+      "cause": "EMET_MESH_ROOT not supplied",
+      "resolution": "reran all 19 suites with workflow-pinned dependencies"
+    },
+    {
+      "test": "first XPO-027 integration run",
+      "tests": 10,
+      "errors": 1,
+      "cause": "IsADirectoryError before explicit descriptor validation",
+      "resolution": "validate regular-file descriptor before fdopen; retain strict test; all ten pass"
+    },
+    {
+      "test": "terminal git push dry-run",
+      "cause": "no terminal GitHub authentication",
+      "resolution": "publish identical tree with connected writer"
+    },
+    {
+      "test": "optional browser layout witness",
+      "cause": "Playwright browser absent and system Chromium launcher binary missing",
+      "resolution": "filter logic executed with a VM DOM fixture; real browser layout remains unverified"
+    }
+  ],
+  "requirement_coverage": {
+    "GEN-01": "LOCAL_VERIFIED",
+    "GEN-02": "LOCAL_VERIFIED",
+    "GEN-03": "LOCAL_VERIFIED",
+    "GEN-04": "LOCAL_VERIFIED",
+    "GEN-05": "LOCAL_VERIFIED",
+    "GEN-06": "LOCAL_VERIFIED",
+    "GEN-07": "LOCAL_VERIFIED"
+  },
+  "publication_ci": "PENDING; actual head and run receipt recorded on phase issue #34",
+  "independent_maintainer_reproduction": false,
+  "release_authority": "human; no merge authorized"
+}

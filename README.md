@@ -86,3 +86,22 @@ python3 scripts/emet_lab.py check emet-output
 ```
 
 Open `emet-output/report.html` to explore the evidence; the eight experiment artifacts contain 213 heterogeneous case records, including intentional refusals. The ninth phase orchestrates generation and artifact consistency checks. No operational signing keys, native adapters, real distributed transaction guarantees or external attestation are established.
+
+## Recursive Genesis and Operation Convergence
+
+The [XPO-027 offline laboratory](docs/XPO-027.md) runs the eight existing XPO-019–026
+experiments, their six available separate verifiers and reference-output replay.
+It produces a deterministic manifest and interactive offline HTML report containing
+420 experiment cases plus 32 quadrature records. These remain separate numerical
+studies, simulations and fixture-file accounting, not a unified runtime or pooled
+performance result.
+
+```sh
+python3 tests/test_genesis_lab.py
+python3 scripts/genesis_lab.py generate genesis-output
+python3 scripts/genesis_lab.py check genesis-output
+```
+
+Open `genesis-output/report.html`. See the [Operation Convergence dashboard](docs/OPERATION_CONVERGENCE.md)
+for the verified baseline, remaining recurrence/resilience/lemma-stream research
+and source audit, or the [session handoff](docs/CONVERGENCE_HANDOFF.md) to resume.
