@@ -3,7 +3,46 @@
 Controlling scope and complete phase register: [dashboard](OPERATION_CONVERGENCE.md).
 Master initiative: [#33](https://github.com/MichaelWave369/XiPhiOmega/issues/33).
 
-## Current checkpoint
+## Current authoritative checkpoint — continuation
+
+The main branch was fetched and verified at `768505c69b5f2d4556221c02665ab515ea23c576`,
+the **actual main merge** of XPO-031 #44. Its implementation head
+`33d03a4dc537c05a6b881cca427c5b2a998df5e5` and the main merge each passed 28/28
+workflows. Head ancestry in main was verified locally. XPO-030 tree
+`142a0580ade65bc6c838849ea59821729dc5e8f8` exactly matches import commit
+`24922bf4833f3596cbc83d25bb33e570e481068c`; that import is now in main through #44.
+The earlier feature-base merge of #42 alone did not establish main integration.
+
+XPO-032 is the current candidate, on `research/xpo-032-nested-phase`, with a PR
+targeting main directly. Six Python tests and the independent JS oracle pass:
+36 snapshots, 60 exhaustive small alignment cases and four canonical/static/
+incompatible controls. [Contract](XPO-032.md), [phase #45](https://github.com/MichaelWave369/XiPhiOmega/issues/45).
+The final exact published SHA, CI and artifact receipt will be recorded on #45
+and master #33 without changing the tested commit solely to name itself.
+
+Controlling continuation input SHA-256:
+`ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.
+Its original private text is not republished. Priority: XPO-032–034, then the
+actual interface/license audit XPO-035 and unified lab XPO-036. Aegis XPO-037–039
+may begin after a coherent verified Mission II checkpoint. No automatic merge.
+
+Reproduce XPO-032 with:
+
+```sh
+python3 tests/test_nested_phase.py
+python3 scripts/nested_phase_lab.py > nested-phase.json
+node scripts/verify_nested_phase.mjs < nested-phase.json
+```
+
+Sampling is continuous rational parent/child composition followed by one floor
+at each global query. Negative floor and resource refusals are part of the contract.
+The alignment `period` denotes a valid common repeat modulus, not necessarily
+the minimal period after constraints are filtered. Preserve XPO-029 definitions.
+
+Read the current master/phase trackers and fresh merge state before resuming.
+The sections below are historical receipts and superseded next-action text.
+
+## Historical XPO-028 checkpoint
 
 - Mission II, candidate XPO-028 E0, branch `research/xpo-028-modular-traversal`.
 - Last verified merged baseline: `7a1e89b1437a057f40930c0233fdac605b25f0a1`.

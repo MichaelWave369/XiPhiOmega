@@ -12,6 +12,33 @@ contracts and code are independent reconstructions, without implied endorsement.
 
 ## Verified starting point
 
+### Current continuation checkpoint
+
+Main is verified at `768505c69b5f2d4556221c02665ab515ea23c576`, the XPO-031
+[#44 main merge](https://github.com/MichaelWave369/XiPhiOmega/pull/44).
+Both its implementation head `33d03a4dc537c05a6b881cca427c5b2a998df5e5` and main
+passed 28/28 workflows. XPO-030's exact verified tree was imported unchanged and
+is present in main through #44; #42's earlier feature merge was insufficient alone.
+XPO-027 reached main via #35; XPO-028/029 reached main via consolidation #40.
+The original baseline and phase tables below are historical snapshots, superseded
+by this checkpoint and current master #33/phase receipts.
+
+| Phase | Current status | Evidence / next action |
+|---|---|---|
+| XPO-027 | MERGED into main | #35; offline layout witness remains outstanding |
+| XPO-028/029 | MERGED into main | Consolidation #40 at `6962928e05be27fbb239ac8d5abffc2c1210e561` |
+| XPO-030/031 | MERGED into main | #44 at `768505c69b5f2d4556221c02665ab515ea23c576`; 28/28 workflows |
+| XPO-032 | LOCAL_VERIFIED, publication pending | [Contract](XPO-032.md), [phase #45](https://github.com/MichaelWave369/XiPhiOmega/issues/45) |
+| XPO-033–036 | PLANNED | Residency, replay, verified interoperability and offline laboratory |
+| XPO-037–039 | PLANNED | Begin after a coherent verified Mission II checkpoint if budget permits |
+
+Continuation specification hash:
+`ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.
+No original private diagrams or communications are published. Every candidate
+must identify its exact verified prerequisite and actual main integration status.
+
+### Historical starting baseline
+
 Rechecked 2026-11-30 Pacific: main `7a1e89b1437a057f40930c0233fdac605b25f0a1`.
 All 23 workflows at main and all 23 at XPO-026 implementation head
 `fd799d6046d5eb3ea21dcb5c14e9e022a2e2e760` passed. No open PRs preceded this
