@@ -71,13 +71,24 @@ and visual qualification; do not claim a production release or complete native
 integration. No automatic merge. Recheck actual main and every PR before resuming.
 XPO-036 exact-head receipt: [CI metadata](convergence/xpo-036-ci.json).
 
-XPO-037 is LOCAL_VERIFIED on `research/xpo-037-aegis-graph`, with three exact
+XPO-037 is CI_VERIFIED at `3202fa2291def44543fb945817702804108a3845`,
+[PR #56](https://github.com/MichaelWave369/XiPhiOmega/pull/56), 34/34 workflows,
+with three exact
 18-vertex/39-edge fixtures and independent Floyd-Warshall/exhaustive-cut checking.
 [Contract](XPO-037.md), [phase #55](https://github.com/MichaelWave369/XiPhiOmega/issues/55).
 Aegis has diameter 3 and vertex/edge connectivity 3; both conventional controls
 have connectivity 4, so no symmetry/optimality claim is made. Six tests pass.
-XPO-038/039 remain planned; next is the incidence/cycle code in this canonical
-edge order. XPO-040–045 and subsequent Lemma work remain roadmap.
+XPO-037 [CI receipt](convergence/xpo-037-ci.json) preserves its exact-head evidence.
+
+XPO-038 is LOCAL_VERIFIED on `research/xpo-038-aegis-cycle-code`,
+[contract](XPO-038.md), [phase #57](https://github.com/MichaelWave369/XiPhiOmega/issues/57).
+The canonical binary incidence/cycle code has length 39, rank 17, dimension 22,
+minimum distance 3. Six tests, 1,024 local message round trips and independent JS
+checking pass. Evidence contains 152 encodings, all 39 single/741 double errors,
+and undetectable triangle/six-cycle controls. Detection through two errors is
+distinct from unique correction through one under an error-count assumption.
+XPO-039 remains planned: bounded localization, ambiguity/miscorrection and known
+erasures. XPO-040–045 and subsequent Lemma work remain roadmap.
 
 Controlling continuation input SHA-256:
 `ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.

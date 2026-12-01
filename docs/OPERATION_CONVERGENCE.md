@@ -33,8 +33,9 @@ by this checkpoint and current master #33/phase receipts.
 | XPO-034 | CI_VERIFIED; main-targeting #50 unmerged | `fea3e10726b435a7ce030763c043ad75721d8be9`, 31/31 workflows; [receipt](convergence/xpo-034-ci.json) |
 | XPO-035 | CI_VERIFIED; main-targeting #52 unmerged | `957105b90e01314e94831d353b8bef578f045fed`, 32/32 workflows; [receipt](convergence/xpo-035-ci.json); native clock bindings remain blocked |
 | XPO-036 | CI_VERIFIED; main-targeting #54 unmerged | `c7e2d9a2ed141c72b060230d2e94d28612d3c3f3`, 33/33 workflows; [receipt](convergence/xpo-036-ci.json); browser review pending |
-| XPO-037 | LOCAL_VERIFIED; publication/CI receipt on #55 | [Canonical graph](XPO-037.md), independent all-pairs and exhaustive cut controls |
-| XPO-038/039 | PLANNED | Incidence/cycle code, then bounded fault localization |
+| XPO-037 | CI_VERIFIED; main-targeting #56 unmerged | `3202fa2291def44543fb945817702804108a3845`, 34/34 workflows; [receipt](convergence/xpo-037-ci.json) |
+| XPO-038 | LOCAL_VERIFIED; publication/CI receipt on #57 | [39,22,3 cycle code](XPO-038.md); all 39 single/741 double errors and independent parity/rank checking |
+| XPO-039 | PLANNED | Bounded localization, multiple-error ambiguity/miscorrection and known erasures |
 
 Continuation specification hash:
 `ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.
