@@ -13,12 +13,22 @@ workflows. Head ancestry in main was verified locally. XPO-030 tree
 `24922bf4833f3596cbc83d25bb33e570e481068c`; that import is now in main through #44.
 The earlier feature-base merge of #42 alone did not establish main integration.
 
-XPO-032 is the current candidate, on `research/xpo-032-nested-phase`, with a PR
-targeting main directly. Six Python tests and the independent JS oracle pass:
+XPO-032 is CI_VERIFIED, [PR #46](https://github.com/MichaelWave369/XiPhiOmega/pull/46),
+head `f14e888918f2a3416dcb46c6a4605b01643f2ce6`, targeting main directly and
+unmerged at this snapshot. All 29 workflows passed. Six Python tests and the independent JS oracle pass:
 36 snapshots, 60 exhaustive small alignment cases and four canonical/static/
 incompatible controls. [Contract](XPO-032.md), [phase #45](https://github.com/MichaelWave369/XiPhiOmega/issues/45).
 The final exact published SHA, CI and artifact receipt will be recorded on #45
 and master #33 without changing the tested commit solely to name itself.
+
+XPO-033 is LOCAL_VERIFIED on `research/xpo-033-operator-residency`. It carries the
+unchanged verified XPO-032 implementation/tests, with its own direct-to-main PR;
+the parent is not misrepresented as merged. Mathematical dependencies XPO-026/029
+are already in main. Six Python tests, independent JS receipt/dense replay, 176
+cases and 528 full matrix passes pass; actual file mutation and forged accounting
+controls pass. Timing was executed into a separate nondeterministic artifact.
+[Contract](XPO-033.md), [phase #47](https://github.com/MichaelWave369/XiPhiOmega/issues/47).
+XPO-032's exact CI metadata is in [receipt](convergence/xpo-032-ci.json).
 
 Controlling continuation input SHA-256:
 `ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.

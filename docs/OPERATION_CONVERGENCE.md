@@ -28,8 +28,9 @@ by this checkpoint and current master #33/phase receipts.
 | XPO-027 | MERGED into main | #35; offline layout witness remains outstanding |
 | XPO-028/029 | MERGED into main | Consolidation #40 at `6962928e05be27fbb239ac8d5abffc2c1210e561` |
 | XPO-030/031 | MERGED into main | #44 at `768505c69b5f2d4556221c02665ab515ea23c576`; 28/28 workflows |
-| XPO-032 | LOCAL_VERIFIED, publication pending | [Contract](XPO-032.md), [phase #45](https://github.com/MichaelWave369/XiPhiOmega/issues/45) |
-| XPO-033–036 | PLANNED | Residency, replay, verified interoperability and offline laboratory |
+| XPO-032 | CI_VERIFIED; main-targeting #46 unmerged | `f14e888918f2a3416dcb46c6a4605b01643f2ce6`, 29/29 workflows; [receipt](convergence/xpo-032-ci.json) |
+| XPO-033 | LOCAL_VERIFIED, publication pending | [Contract](XPO-033.md), [phase #47](https://github.com/MichaelWave369/XiPhiOmega/issues/47); 176 actual-read cases and full dense parity |
+| XPO-034–036 | PLANNED | Replay, verified interoperability and offline laboratory |
 | XPO-037–039 | PLANNED | Begin after a coherent verified Mission II checkpoint if budget permits |
 
 Continuation specification hash:

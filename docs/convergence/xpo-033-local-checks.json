@@ -1,0 +1,29 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "phase": "XPO-033",
+  "status": "LOCAL_VERIFIED",
+  "mathematical_prerequisite_main": "768505c69b5f2d4556221c02665ab515ea23c576",
+  "tests": {
+    "python": 6,
+    "independent_js_oracle": true,
+    "cases": 176,
+    "full_matrix_passes": 528,
+    "actual_file_mutation_control": true,
+    "forged_output_and_cost_controls": true
+  },
+  "artifact": {
+    "bytes": 5562500,
+    "sha256": "fcff5a80b22949bf8200a986520b2949eef74dbc6841dc2bdb4e9c7225329e15"
+  },
+  "source_hashes": {
+    "src/operator_residency.py": "3fbf5c7c3154bf7093dcfe9f0b5d7f0c72689fe98b3367a382f220ae92bed69f",
+    "scripts/operator_residency_lab.py": "f9bd0eadfbdd26898f536f805ddba1d7014e7854fc20a8b22581c3f8c988ab1c",
+    "scripts/verify_operator_residency.mjs": "3f5b95072f8271a950db0113f3959252ad4632abbb5595a7184ee7a984ea077b"
+  },
+  "wall_time_capture_executed": true,
+  "timing_rows": 176,
+  "timing_in_deterministic_evidence": false,
+  "new_dependencies": [],
+  "independent_maintainer_reproduction": false,
+  "physical_disk_or_gpu_claim": false
+}
