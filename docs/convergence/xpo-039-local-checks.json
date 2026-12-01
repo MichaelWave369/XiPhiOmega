@@ -1,0 +1,33 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "phase": "XPO-039",
+  "status": "LOCAL_VERIFIED",
+  "verified_parent": "69e6cb4c1a67bc50e8864bca80be5a093de88df3",
+  "parent_workflows_passed": 35,
+  "tests": {
+    "python": 7,
+    "graph_regression_python": 6,
+    "cycle_regression_python": 6,
+    "independent_js_oracle": true,
+    "two_generations_equal": true,
+    "single_errors": 39,
+    "distinct_double_errors": 741,
+    "single_syndrome_multiple_error_aliases": 39,
+    "erasures": 788,
+    "undetectable_cycles": 2,
+    "conditional_double_error_miscorrections": 60,
+    "unsupported_double_error_syndromes": 681,
+    "erasure_unique_conditional": 783,
+    "erasure_ambiguous": 3,
+    "erasure_inconsistent": 2,
+    "wrong_unique_recovery_outside_erasure_premise": true
+  },
+  "artifact": {
+    "bytes": 1017958,
+    "sha256": "ffd60fae971120cbebe2f75c46c688a46c59b347822d9b8de45c4914187ef85c"
+  },
+  "conservative_default_corrects": false,
+  "syndrome_authentication": false,
+  "quantum_code": false,
+  "live_fault_injection": false
+}

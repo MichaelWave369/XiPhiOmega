@@ -34,8 +34,8 @@ by this checkpoint and current master #33/phase receipts.
 | XPO-035 | CI_VERIFIED; main-targeting #52 unmerged | `957105b90e01314e94831d353b8bef578f045fed`, 32/32 workflows; [receipt](convergence/xpo-035-ci.json); native clock bindings remain blocked |
 | XPO-036 | CI_VERIFIED; main-targeting #54 unmerged | `c7e2d9a2ed141c72b060230d2e94d28612d3c3f3`, 33/33 workflows; [receipt](convergence/xpo-036-ci.json); browser review pending |
 | XPO-037 | CI_VERIFIED; main-targeting #56 unmerged | `3202fa2291def44543fb945817702804108a3845`, 34/34 workflows; [receipt](convergence/xpo-037-ci.json) |
-| XPO-038 | LOCAL_VERIFIED; publication/CI receipt on #57 | [39,22,3 cycle code](XPO-038.md); all 39 single/741 double errors and independent parity/rank checking |
-| XPO-039 | PLANNED | Bounded localization, multiple-error ambiguity/miscorrection and known erasures |
+| XPO-038 | CI_VERIFIED; main-targeting #58 unmerged | `69e6cb4c1a67bc50e8864bca80be5a093de88df3`, 35/35 workflows; [receipt](convergence/xpo-038-ci.json) |
+| XPO-039 | LOCAL_VERIFIED; publication/CI receipt on #59 | [Conditional localization](XPO-039.md): all single/double errors, 39 aliases and 788 erasure cases; conservative default and explicit miscorrection controls |
 
 Continuation specification hash:
 `ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.

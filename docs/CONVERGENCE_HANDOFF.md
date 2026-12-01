@@ -80,15 +80,32 @@ Aegis has diameter 3 and vertex/edge connectivity 3; both conventional controls
 have connectivity 4, so no symmetry/optimality claim is made. Six tests pass.
 XPO-037 [CI receipt](convergence/xpo-037-ci.json) preserves its exact-head evidence.
 
-XPO-038 is LOCAL_VERIFIED on `research/xpo-038-aegis-cycle-code`,
+XPO-038 is CI_VERIFIED at `69e6cb4c1a67bc50e8864bca80be5a093de88df3`,
+[PR #58](https://github.com/MichaelWave369/XiPhiOmega/pull/58), all 35/35 workflows,
 [contract](XPO-038.md), [phase #57](https://github.com/MichaelWave369/XiPhiOmega/issues/57).
 The canonical binary incidence/cycle code has length 39, rank 17, dimension 22,
 minimum distance 3. Six tests, 1,024 local message round trips and independent JS
 checking pass. Evidence contains 152 encodings, all 39 single/741 double errors,
 and undetectable triangle/six-cycle controls. Detection through two errors is
 distinct from unique correction through one under an error-count assumption.
-XPO-039 remains planned: bounded localization, ambiguity/miscorrection and known
-erasures. XPO-040–045 and subsequent Lemma work remain roadmap.
+XPO-038 [CI receipt](convergence/xpo-038-ci.json) preserves exact-head evidence.
+
+XPO-039 is LOCAL_VERIFIED on `research/xpo-039-aegis-localization`,
+[contract](XPO-039.md), [phase #59](https://github.com/MichaelWave369/XiPhiOmega/issues/59).
+Seven tests plus unchanged six-test graph and six-test cycle regressions pass.
+Independent JS endpoint parity and graph-component/leaf-peeling verification
+checks all 39 singles, 741 doubles, 39 single-syndrome aliases and 788 erasure
+cases. Default localization retains uncertainty and performs no correction.
+A false at-most-one-error premise miscorrects 60 doubles; 681 refuse. Known
+erasures distinguish unique, ambiguous and inconsistent systems; a wrong unerased
+bit can still yield a unique wrong codeword. No parity authentication claim.
+
+This is the requested Aegis opening checkpoint, not all of Mission III. Stop
+expanding at this natural milestone and preserve publication/CI receipts. Next
+executable action: XPO-040 distributed erasure recovery, using the verified
+canonical code, explicit placement/transport model and preserved erasure premises.
+Recheck main/PR state first; all candidates since XPO-032 target main and remain
+unmerged at this snapshot. XPO-040–045 and LEMMA-001–009 remain roadmap.
 
 Controlling continuation input SHA-256:
 `ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.
