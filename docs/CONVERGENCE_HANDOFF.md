@@ -5,17 +5,25 @@ Master initiative: [#33](https://github.com/MichaelWave369/XiPhiOmega/issues/33)
 
 ## Current checkpoint
 
-- Mission I, candidate XPO-027 E0, branch `research/xpo-027-genesis-laboratory`.
+- Mission II, candidate XPO-028 E0, branch `research/xpo-028-modular-traversal`.
 - Last verified merged baseline: `7a1e89b1437a057f40930c0233fdac605b25f0a1`.
 - XPO-026 PR #32 merged from `fd799d6046d5eb3ea21dcb5c14e9e022a2e2e760`.
 - Exact earlier XPO-019–026 heads/merges and their successful workflow counts:
   [baseline receipt](convergence/baseline.json).
-- New candidate: LOCAL_VERIFIED. Ten integration tests pass after the descriptor
+- XPO-027: CI_VERIFIED at `5496fc20d8e7d1c369f9f5ae4db46db374089817`, PR #35.
+  All 24 workflows passed. Ten integration tests pass after the descriptor
   correction; fresh generation and full evidence check pass. Prior 52 Python
   tests, 19 Node conformance suites and nine separate evidence oracles pass.
-  Final published head, PR, CI and artifact receipt will be recorded on tracker #33
+  Published head, PR, CI and artifact receipt are recorded on tracker #33
   and [phase issue #34](https://github.com/MichaelWave369/XiPhiOmega/issues/34).
-  Do not infer CI or merge from this source snapshot.
+  XPO-027 remains unmerged. [CI receipt](convergence/xpo-027-ci.json) records the
+  exact head, run/step results and artifact metadata without claiming archive reproduction.
+- XPO-028 is LOCAL_VERIFIED: seven Python tests, Node conformance with 128 canonical
+  cross-runtime exchanges, all seven exhaustive canonical walks, fresh generation,
+  independent Node evidence verification and six prior streaming tests pass.
+  It explicitly depends on
+  that verified unmerged head; its stacked PR must target the XPO-027 branch.
+  Exact final publication/CI receipt: [phase #36](https://github.com/MichaelWave369/XiPhiOmega/issues/36).
 
 ## Reproduce
 
@@ -25,6 +33,10 @@ Python 3.10+; full existing tests also need Node 20+ and OpenSSL 3.
 python3 tests/test_genesis_lab.py
 python3 scripts/genesis_lab.py generate genesis-output
 python3 scripts/genesis_lab.py check genesis-output
+python3 tests/test_modular_traversal.py
+node tests/modular-traversal-conformance.mjs
+python3 scripts/modular_traversal_lab.py > traversal.json
+node scripts/verify_modular_traversal.mjs < traversal.json
 ```
 
 Existing output destinations are refused. Open `genesis-output/report.html` locally.
@@ -71,11 +83,17 @@ Do not merge without explicit human authorization.
 - Future integration is blocked on exact contracts and licensing. PhiGenesis's
   license is unresolved at its inspected revision. Pocket rotor work exists in
   PhiStream; PixelForge's actual repo is `parallax-pixelforge`.
-- Every Mission II–V implementation remains planned. No new repository is required.
+- XPO-028 reuses the original XPO-026 Python traversal helpers, adds a strict
+  decimal-string adapter and independently implements JavaScript BigInt arithmetic.
+  Runtime depth is bounded at 64 and index length at 256 digits; only canonical
+  witnesses enumerate addresses. The original displacement meaning is preserved.
+- Every phase after XPO-028 remains planned. No new repository is required.
 
-Next action: finish XPO-027 checks, publish a scoped PR and verify all CI at its
-exact head. Then advance XPO-028 using the verified prerequisite, explicitly
-identifying an unmerged branch dependency if human merging has not occurred.
+Next action: finish XPO-028 verification, publish its scoped stacked PR and verify
+CI at its exact head. Merge order is XPO-027 #35 first, then XPO-028, subject to
+human authorization. After that verified checkpoint, implement XPO-029's exact
+normalized clocks and combined minimal recurrence as a separate phase, preserving
+the original modular displacement channel. Do not invent a merged prerequisite.
 Future mathematical questions include source definitions of lemma streams and
 relativity loops; no formalism is attributed to a contributor without clarification.
 

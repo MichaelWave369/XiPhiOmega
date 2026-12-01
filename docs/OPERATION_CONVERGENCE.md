@@ -30,23 +30,24 @@ commits, not promises about future CI or upstream changes.
 | XPO-024 | MERGED | [#30](https://github.com/MichaelWave369/XiPhiOmega/pull/30) | `ad6c43d9a336894cf4e1919d78f14eaffaeb0463` | `c1006f406a723486b10a264df4d068c11d0fc2e5` |
 | XPO-025 | MERGED | [#31](https://github.com/MichaelWave369/XiPhiOmega/pull/31) | `ba8b0cb790e368721883f7eb94947c48d78f9231` | `3a90d16709a47929b58165efd3619f881d021639` |
 | XPO-026 | MERGED | [#32](https://github.com/MichaelWave369/XiPhiOmega/pull/32) | `fd799d6046d5eb3ea21dcb5c14e9e022a2e2e760` | `7a1e89b1437a057f40930c0233fdac605b25f0a1` |
-| XPO-027 | LOCAL_VERIFIED | [Phase #34](https://github.com/MichaelWave369/XiPhiOmega/issues/34); exact publication receipt on tracker | Candidate branch `research/xpo-027-genesis-laboratory` | Unmerged |
+| XPO-027 | CI_VERIFIED: 24/24 workflows | [PR #35](https://github.com/MichaelWave369/XiPhiOmega/pull/35), [phase #34](https://github.com/MichaelWave369/XiPhiOmega/issues/34) | `5496fc20d8e7d1c369f9f5ae4db46db374089817` | Unmerged |
+| XPO-028 | LOCAL_VERIFIED | [Phase #36](https://github.com/MichaelWave369/XiPhiOmega/issues/36); publication receipt on tracker | Branch `research/xpo-028-modular-traversal`, based on verified unmerged #35 | Unmerged |
 
-## Active milestone: XPO-027 E0
+## Mission I closeout: XPO-027 E0
 
 The smallest coherent next experiment is the offline Genesis laboratory. All eight
 prerequisites are merged. No prior algorithm, interface or test is replaced.
 
 | Requirement | Implementation and verification hook | Candidate status |
 |---|---|---|
-| GEN-01 Execute all eight protocols | `scripts/genesis_lab.py`: fixed producer allowlist | LOCAL_VERIFIED |
-| GEN-02 Use available separate verifiers | Six existing Python oracles; XPO-024 uses bundled XPO-023 baseline | LOCAL_VERIFIED |
-| GEN-03 Deterministic JSON and offline HTML | Canonical artifact/index bytes and tested filter logic; browser layout unverified | LOCAL_VERIFIED with noted UI limit |
-| GEN-04 Hashes, schemas, counts and results | Manifest including source hashes and 420 + 32 records | LOCAL_VERIFIED |
-| GEN-05 Accurate measurement classification | Per-phase evidence kind and explicit timing/file-I/O flags | LOCAL_VERIFIED |
-| GEN-06 Refuse incomplete/malformed/inconsistent input | Strict JSON, bounded regular files, full reference replay | LOCAL_VERIFIED |
-| GEN-07 Reproduction and corruption tests | `tests/test_genesis_lab.py`: all ten tests pass | LOCAL_VERIFIED |
-| GEN-08 Preserve regressions and publish exact-head evidence | 52 prior Python tests, 19 Node suites and nine prior oracles pass; existing workflows intact | LOCAL_VERIFIED; CI pending |
+| GEN-01 Execute all eight protocols | `scripts/genesis_lab.py`: fixed producer allowlist | CI_VERIFIED |
+| GEN-02 Use available separate verifiers | Six existing Python oracles; XPO-024 uses bundled XPO-023 baseline | CI_VERIFIED |
+| GEN-03 Deterministic JSON and offline HTML | Canonical artifact/index bytes and tested filter logic; browser layout unverified | CI_VERIFIED with noted UI limit |
+| GEN-04 Hashes, schemas, counts and results | Manifest including source hashes and 420 + 32 records | CI_VERIFIED |
+| GEN-05 Accurate measurement classification | Per-phase evidence kind and explicit timing/file-I/O flags | CI_VERIFIED |
+| GEN-06 Refuse incomplete/malformed/inconsistent input | Strict JSON, bounded regular files, full reference replay | CI_VERIFIED |
+| GEN-07 Reproduction and corruption tests | `tests/test_genesis_lab.py`: all ten tests pass | CI_VERIFIED |
+| GEN-08 Preserve regressions and publish exact-head evidence | 52 prior Python tests, 19 Node suites and nine prior oracles pass; existing workflows intact | CI_VERIFIED: 24/24 workflows |
 
 No additional runtime dependencies. No scope or architecture deviation from this
 milestone. Numerical byte reproducibility retains the existing XPO-020 runtime
@@ -54,15 +55,26 @@ dependency; cross-platform identity is not claimed. The two phases without separ
 evidence oracles are explicitly distinguished. Independent human reproduction and
 release qualification remain deferred. See [XPO-027 contract](XPO-027.md).
 
+## Active milestone: XPO-028 E0
+
+[Contract and requirement register](XPO-028.md). Seven Python tests, independent
+Node conformance, 128 byte-identical cross-runtime exchanges, fresh corpus
+generation and independent Node corpus verification pass locally. The unchanged
+six-test XPO-026 streaming regression also passes. Evidence contains 448 bounded
+atlas/operator cases, seven exhaustive canonical first-return witnesses and 14
+signed huge-index samples. [Local receipt](convergence/xpo-028-local-checks.json).
+No new dependencies or deviations. The prerequisite #35 is CI-verified but unmerged.
+XPO-029 and later phases remain planned; no modulo-110 phase clocks are added here.
+
 ## Remaining missions in dependency order
 
-All rows below are **PLANNED**. A new phase receives its own issue and scoped PR
+Rows after active XPO-028 are **PLANNED**. A new phase receives its own issue and scoped PR
 when activated. Dependencies may be CI-verified branches, but must be identified as
 unmerged until a human authorizes merging. No synthetic/native adapter equivalence.
 
 | Mission | Phase | Objective |
 |---|---|---|
-| II | XPO-028 | Modular traversal operators |
+| II | [XPO-028](XPO-028.md) | Active: bounded exact modular traversal operators |
 | II | XPO-029 | Exact coupled phase recurrence |
 | II | XPO-030 | Complete state identity contract |
 | II | XPO-031 | Developmental continuity across recurrence |
