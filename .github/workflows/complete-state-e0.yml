@@ -1,0 +1,27 @@
+name: XPO-030 complete state identity
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  complete-state:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_complete_state.py
+      - run: python3 scripts/complete_state_lab.py > complete-state.json
+      - run: node scripts/verify_complete_state.mjs < complete-state.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-030-complete-state
+          path: complete-state.json
+          if-no-files-found: error
