@@ -1,0 +1,23 @@
+name: XPO-026 weight streaming
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  weight-streaming:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tests/test_weight_streaming.py
+      - run: python3 scripts/weight_streaming_lab.py > weight-streaming.json
+      - run: python3 scripts/verify_weight_streaming.py < weight-streaming.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-026-weight-streaming
+          path: weight-streaming.json
+          if-no-files-found: error
