@@ -30,8 +30,9 @@ by this checkpoint and current master #33/phase receipts.
 | XPO-030/031 | MERGED into main | #44 at `768505c69b5f2d4556221c02665ab515ea23c576`; 28/28 workflows |
 | XPO-032 | CI_VERIFIED; main-targeting #46 unmerged | `f14e888918f2a3416dcb46c6a4605b01643f2ce6`, 29/29 workflows; [receipt](convergence/xpo-032-ci.json) |
 | XPO-033 | CI_VERIFIED; main-targeting #48 unmerged | `8368cdd09000a6571ddf0e040dbc68e7c69de1ed`, 30/30 workflows; [receipt](convergence/xpo-033-ci.json) |
-| XPO-034 | LOCAL_VERIFIED, publication pending | [Contract](XPO-034.md), [phase #49](https://github.com/MichaelWave369/XiPhiOmega/issues/49); 120 histories and 288 retained checkpoint reconstructions |
-| XPO-035–036 | PLANNED | Actual-interface interoperability and offline laboratory |
+| XPO-034 | CI_VERIFIED; main-targeting #50 unmerged | `fea3e10726b435a7ce030763c043ad75721d8be9`, 31/31 workflows; [receipt](convergence/xpo-034-ci.json) |
+| XPO-035 | LOCAL_VERIFIED, publication pending | [Contract](XPO-035.md), [phase #51](https://github.com/MichaelWave369/XiPhiOmega/issues/51); native fixture witnesses and explicit blocked bindings |
+| XPO-036 | PLANNED | Unified offline laboratory and responsive evidence visualizations |
 | XPO-037–039 | PLANNED | Begin after a coherent verified Mission II checkpoint if budget permits |
 
 Continuation specification hash:

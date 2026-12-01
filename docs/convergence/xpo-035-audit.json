@@ -1,0 +1,78 @@
+{
+  "schema": "xpo-035-audit-v1",
+  "xi_source_baseline": "fea3e10726b435a7ce030763c043ad75721d8be9",
+  "repositories": [
+    {
+      "repository": "MichaelWave369/XiPhiOmega",
+      "revision": "fea3e10726b435a7ce030763c043ad75721d8be9",
+      "license": "MIT",
+      "source": "src/historical_replay.py",
+      "status": "REFERENCE_EXECUTED",
+      "boundary": "Own versioned mathematical/state/replay contracts; no external authority"
+    },
+    {
+      "repository": "MichaelWave369/Altermath",
+      "revision": "919f3ec1fedb0f447d8bbec56cf9bccb7a4eecc8",
+      "license": "MIT",
+      "source": "src/abl-belt.mjs",
+      "source_blob_sha": "4aa0615044d3f249e31720da6ec23215fa23888e",
+      "status": "NATIVE_BIT_TRANSFORM_WITNESS",
+      "boundary": "No native modulo-110 clock engine binding claimed"
+    },
+    {
+      "repository": "MichaelWave369/NBGPocketMesh",
+      "revision": "7912d5bab40effb621906833f0ab83bad511018f",
+      "license": "MIT",
+      "source": "src/router.mjs",
+      "source_blob_sha": "d19071526618e05f65b48d27c4ada3bfb7ff0fc2",
+      "status": "NATIVE_ROUTING_FIXTURE",
+      "boundary": "Declared adapter routing metadata remains SIMULATED; no native clock execution"
+    },
+    {
+      "repository": "MichaelWave369/PhiChronos",
+      "revision": "150af447c007ff9411492cc1c8333675d53628be",
+      "license": "MIT",
+      "source": "src/phichronos/chronology.py",
+      "source_blob_sha": "b059285f4ad8721205cbba974c320aaee87fe525",
+      "status": "BLOCKED",
+      "boundary": "Inspected chronology quotient API takes finite floats, no versioned exact recurrence ingress contract"
+    },
+    {
+      "repository": "MichaelWave369/PhiMemory9",
+      "revision": "d6e5ab1bead458d9af37636d2e81782bf4314276",
+      "license": "MIT",
+      "source": "src/phimemory9/core.py",
+      "source_blob_sha": "7f59a6628b106f7f6ad96dacb77a32f8dbcb4a88",
+      "status": "NATIVE_OPAQUE_STORAGE_WITNESS",
+      "boundary": "Stores packet bytes; does not execute recurrence semantics"
+    },
+    {
+      "repository": "MichaelWave369/PhiGenesis",
+      "revision": "e5996fd680ad39f051f31659a20f8d546f1c0991",
+      "license": "NOASSERTION",
+      "source": "runtime/cycle3/protocol.mjs",
+      "source_blob_sha": "8ec0204c74e8385362684d1b7f241ba6e9c49e4c",
+      "status": "BLOCKED",
+      "boundary": "No detected license or LICENSE file at pinned revision; do not import"
+    },
+    {
+      "repository": "MichaelWave369/PhiStream",
+      "revision": "3dbffe98092bb17843c6ed3d4ff6b129c71a7436",
+      "license": "MIT",
+      "source": "phistream/format.py",
+      "source_blob_sha": "d7cb87f0e03ff21d40e58d643cd4fb59a6d7604c",
+      "status": "BLOCKED",
+      "boundary": "Inspected ModelStore is a tensor format, not recurrence packet/clock transport"
+    },
+    {
+      "repository": "MichaelWave369/PhiOS",
+      "revision": "60c7fa5917ba42db7eabcb49849d81843885a583",
+      "license": "MIT",
+      "source": "phios/emet_integrity_advisory.py",
+      "source_blob_sha": "40978d1ae101187abf138f7797749b89d9347cc2",
+      "status": "NATIVE_REFUSAL_WITNESS",
+      "boundary": "BLOCKED: consumer accepts only frozen E8 report bytes, not XPO recurrence schema"
+    }
+  ],
+  "independent_maintainer_reproduction": false
+}

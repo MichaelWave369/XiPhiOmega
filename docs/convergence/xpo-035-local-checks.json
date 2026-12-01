@@ -1,0 +1,38 @@
+{
+  "schema": "xpo.convergence.local-checks.v1",
+  "phase": "XPO-035",
+  "status": "LOCAL_VERIFIED",
+  "verified_parent": "fea3e10726b435a7ce030763c043ad75721d8be9",
+  "parent_workflows_passed": 31,
+  "tests": {
+    "python": 5,
+    "independent_js_oracle": true,
+    "native_storage_packets": 6,
+    "native_routes_on_simulated_metadata": 6,
+    "native_bit_round_trips": 2,
+    "native_phios_refusals": 6,
+    "repeat_native_generations_equal": true
+  },
+  "artifact": {
+    "bytes": 18234,
+    "sha256": "896a86d93e56d9603f59aac8e32e14168ac5a1b81f31fc6d2169f0b51a1e69cc"
+  },
+  "dependency_pins": {
+    "MichaelWave369/XiPhiOmega": "fea3e10726b435a7ce030763c043ad75721d8be9",
+    "MichaelWave369/Altermath": "919f3ec1fedb0f447d8bbec56cf9bccb7a4eecc8",
+    "MichaelWave369/NBGPocketMesh": "7912d5bab40effb621906833f0ab83bad511018f",
+    "MichaelWave369/PhiChronos": "150af447c007ff9411492cc1c8333675d53628be",
+    "MichaelWave369/PhiMemory9": "d6e5ab1bead458d9af37636d2e81782bf4314276",
+    "MichaelWave369/PhiGenesis": "e5996fd680ad39f051f31659a20f8d546f1c0991",
+    "MichaelWave369/PhiStream": "3dbffe98092bb17843c6ed3d4ff6b129c71a7436",
+    "MichaelWave369/PhiOS": "60c7fa5917ba42db7eabcb49849d81843885a583"
+  },
+  "native_clock_execution": false,
+  "blocked_bindings": [
+    "PhiGenesis license/contract",
+    "PhiChronos exact recurrence ingress",
+    "PhiStream recurrence packet transport",
+    "PhiOS new advisory contract"
+  ],
+  "independent_maintainer_reproduction": false
+}

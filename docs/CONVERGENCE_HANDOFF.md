@@ -31,7 +31,8 @@ controls pass. Timing was executed into a separate nondeterministic artifact.
 [Contract](XPO-033.md), [phase #47](https://github.com/MichaelWave369/XiPhiOmega/issues/47).
 XPO-032's exact CI metadata is in [receipt](convergence/xpo-032-ci.json).
 
-XPO-034 is LOCAL_VERIFIED on `research/xpo-034-historical-replay`, carrying unchanged
+XPO-034 is CI_VERIFIED at `fea3e10726b435a7ce030763c043ad75721d8be9`, [PR #50](https://github.com/MichaelWave369/XiPhiOmega/pull/50),
+all 31/31 workflows passed, carrying unchanged
 verified XPO-032/033 implementation with a direct-to-main PR. Six tests and the
 independent JS oracle pass: 120 histories, 288 checkpoint/suffix reconstructions,
 24 inverse projections and 257 reversible bit transforms. XPO-031's transition
@@ -39,6 +40,20 @@ set remains untouched; a separate versioned journal adds payload reset and retai
 checkpoint/head commitments. [Contract](XPO-034.md), [phase #49](https://github.com/MichaelWave369/XiPhiOmega/issues/49).
 XPO-033's CI receipt is [here](convergence/xpo-033-ci.json). Neither feature branch
 is assumed to be integrated into main; recheck merge state before continuing.
+
+XPO-035 is LOCAL_VERIFIED on `research/xpo-035-recurrence-interop`, with a separate
+direct-to-main PR carrying unchanged verified prerequisites. Five tests and an
+independent JS oracle pass. Actual clean pinned MIT-source calls cover six opaque
+PhiMemory9 storage/transfer/cold-reopen packets, six simulated-metadata native
+PocketMesh routes, two native Altermath bit round trips, and six native PhiOS
+unsupported-packet refusals. [Audit](convergence/xpo-035-audit.json), [contract](XPO-035.md),
+[phase #51](https://github.com/MichaelWave369/XiPhiOmega/issues/51).
+Native clock execution remains unestablished. PhiGenesis reuse is license-blocked;
+the inspected PhiChronos/PhiStream APIs and frozen PhiOS advisory lack the required
+recurrence contract. Do not describe these as native clock integrations. Dependency
+directories must be clean exact checkouts; no existing user database is used.
+XPO-034 CI metadata: [receipt](convergence/xpo-034-ci.json). Next: XPO-036 offline
+laboratory covering all eight XPO-028–035 experiments, including visible blockers.
 
 Controlling continuation input SHA-256:
 `ceea65ae4d6d26d324cda67883b8d3ff65cc8aad52ff1595d1d9ee2cf05f665f`.
