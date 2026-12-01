@@ -170,3 +170,7 @@ issue/PR receipts can record the final commit without a self-referential source 
 ## XPO-029 continuation checkpoint
 
 XPO-028 #37 exact head `655f6b6baea5e6ea197039906b2225f8d8bfa830` independently rechecked: 25/25 workflows passed; #35 remains draft with 24/24 passed. Both unmerged. XPO-029 candidate is stacked on #37 and tracked in #38. [Phase contract](XPO-029.md). This supersedes earlier next-action/status text for XPO-028. XPO-029 implementation/CI receipts belong on the tracker and PR, not a self-referential commit. No browser layout witness or merge authorization. Next after successful verification: XPO-030 complete state identity. Reproduction commands are in the phase contract.
+
+## XPO-030 continuation checkpoint
+
+#35 merged into main at ef1e510e0fda2f7881576a1ee2a9f0ed8583ac01. #37 and #39 merged into their stacked bases (6fee61a4c7e00fb8a8af15788463e630419136c4 and dec218af47ec4c8dbb0b37ff87f6a963a67f37d0), not main. XPO-029 implementation head 8f3650c368e3b5cd6b057b18a15cd0bccca5450a passed 26/26 workflows; its tree matches the #39 merge. Consolidation #40 targets main; XPO-030 stacks on its branch, not on main. [Phase #41](https://github.com/MichaelWave369/XiPhiOmega/issues/41), [contract and reproduction](XPO-030.md). This supersedes previous merge-status/next-action notes. Fresh CI and human merge authorization required; browser layout witness still pending. Next XPO-031 after verification.
