@@ -1,0 +1,27 @@
+name: XPO-031 developmental continuity
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  developmental-continuity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_developmental_continuity.py
+      - run: python3 scripts/developmental_continuity_lab.py > developmental-continuity.json
+      - run: node scripts/verify_developmental_continuity.mjs < developmental-continuity.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-031-developmental-continuity
+          path: developmental-continuity.json
+          if-no-files-found: error
