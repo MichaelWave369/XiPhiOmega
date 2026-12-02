@@ -1,0 +1,27 @@
+name: LEMMA-004 exact temporal synchronization
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_lemma_clock.py
+      - run: python3 scripts/lemma_clock_lab.py > lemma-clock.json
+      - run: node scripts/verify_lemma_clock.mjs < lemma-clock.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lemma-004-exact-clock
+          path: lemma-clock.json
+          if-no-files-found: error
