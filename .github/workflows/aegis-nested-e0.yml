@@ -1,0 +1,27 @@
+name: XPO-042 nested error correcting domains
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  nested:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_aegis_nested.py
+      - run: python3 scripts/aegis_nested_lab.py > aegis-nested.json
+      - run: node scripts/verify_aegis_nested.mjs < aegis-nested.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-042-aegis-nested
+          path: aegis-nested.json
+          if-no-files-found: error
