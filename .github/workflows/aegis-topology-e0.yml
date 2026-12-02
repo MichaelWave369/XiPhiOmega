@@ -1,0 +1,27 @@
+name: XPO-043 latent topology optimization
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  topology:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_aegis_topology.py
+      - run: python3 scripts/aegis_topology_lab.py > aegis-topology.json
+      - run: node scripts/verify_aegis_topology.mjs < aegis-topology.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xpo-043-aegis-topology
+          path: aegis-topology.json
+          if-no-files-found: error
