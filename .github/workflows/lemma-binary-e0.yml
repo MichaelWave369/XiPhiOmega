@@ -1,0 +1,27 @@
+name: LEMMA-002 canonical binary scene codec
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  binary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_lemma_binary.py
+      - run: python3 scripts/lemma_binary_lab.py > lemma-binary.json
+      - run: node scripts/verify_lemma_binary.mjs < lemma-binary.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lemma-002-binary-codec
+          path: lemma-binary.json
+          if-no-files-found: error
