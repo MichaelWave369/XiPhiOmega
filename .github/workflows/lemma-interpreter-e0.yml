@@ -1,0 +1,27 @@
+name: LEMMA-003 bounded frame interpreter
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  interpreter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 tests/test_lemma_interpreter.py
+      - run: python3 scripts/lemma_interpreter_lab.py > lemma-interpreter.json
+      - run: node scripts/verify_lemma_interpreter.mjs < lemma-interpreter.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lemma-003-frame-interpreter
+          path: lemma-interpreter.json
+          if-no-files-found: error
