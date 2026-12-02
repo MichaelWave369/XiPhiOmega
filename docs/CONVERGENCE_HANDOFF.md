@@ -249,3 +249,7 @@ XPO-040 #62 reached main at `e0b20efe9c28be62b49f4085d6e3b497ae9e3eba` with 37/3
 ## XPO-042 continuation checkpoint
 
 XPO-041 #64 reached main at `c6099e00266dc878b76ffabf4de89bd2640e1d3c`, 38/38 exact-head workflows successful. Main tree `15f26e4bab5b26deba682408c61a6504044fe3cc`. XPO-042 [phase #65](https://github.com/MichaelWave369/XiPhiOmega/issues/65), [contract](XPO-042.md): nested row/column product code versus matched flat XOR, 492 erasure cases and four negative controls, independent generator-rank and closure oracle. Direct-to-main candidate; verify exact-head CI before merging. Synthetic 7x12 source and view mappings preserved; no historical glyphs, live storage or network guarantees. This supersedes earlier status/next-action notes. Next XPO-043. Existing historical, licensing, native and browser qualifications remain open.
+
+## XPO-043 continuation checkpoint
+
+XPO-042 #66 reached main at `155566d54d570b49a52967db26ba625f1d0db228`, 39/39 exact-head workflows passed. XPO-043 [phase #67](https://github.com/MichaelWave369/XiPhiOmega/issues/67), [contract](XPO-043.md): bounded classical latent graph decoder vs direct and random swaps, same backbone/edge/placement/evaluation budgets, training and held-out controls, independent full replay and actual final RS reconstruction. Candidate targets main. Verify exact-head CI before merging. No neural/quantum/FEM, historical transcription or live network claim. Next XPO-044 protected weight streaming. Prior qualifications remain open.
