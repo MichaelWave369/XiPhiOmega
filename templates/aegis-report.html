@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AEGIS · Unified resilience laboratory</title>
+<style>
+:root{color-scheme:dark;background:#111923;color:#edf3f7;font:16px/1.5 system-ui}*{box-sizing:border-box}body{max-width:1050px;margin:auto;padding:1rem}h1,h2{line-height:1.2}h1{color:#90e0d0}a{color:#a6d7ff}section{border:1px solid #405667;border-radius:12px;padding:1rem;margin:1rem 0}label{display:block;margin:.7rem 0 .25rem}select,button{font:inherit;min-height:44px;max-width:100%;background:#203448;color:#fff;border:1px solid #7896a7;border-radius:6px;padding:.5rem}select{width:100%}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ffd178;outline-offset:2px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0b1119;padding:1rem;border-radius:6px}#slots{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:3px;margin:1rem 0}#slots span{display:grid;place-items:center;min-height:26px;font-size:.72rem;border-radius:3px;color:#fff;background:#235f72}.lost,#slots .lost{background:#8d3038}.isolated,#slots .isolated{background:#76551e}.repaired,#slots .repaired{background:#22744c}.legend{font-size:.9rem}li{overflow-wrap:anywhere}code{overflow-wrap:anywhere}@media(max-width:480px){body{padding:.65rem}section{padding:.75rem}#slots span{min-height:23px;font-size:.62rem}}
+</style></head><body>
+<header><p>PHI369 Labs / Operation Convergence</p><h1>AEGIS · Unified resilience laboratory</h1><p>Eight independently checked protocols. Recorded evidence, not live fault injection. Authority NONE.</p></header>
+<section><h2>Experiment explorer</h2><label for="phase">Protocol</label><select id="phase"></select>
+<label for="case">Recorded case</label><select id="case"></select>
+<button id="heal" type="button" hidden>Show after link healing</button>
+<p id="caption"></p><div id="slots" aria-label="Recorded slot states"></div>
+<p class="legend">Blue: available · Red: erased or unresolved · Amber: isolated · Green: reconstructed. Error witnesses use red to mark affected coordinates, not necessarily erased data.</p>
+<pre id="details" aria-live="polite"></pre></section>
+<section><h2>Evidence and reproduction</h2><ul id="evidence"></ul><p>Read <a href="index.json">source and artifact commitments</a> and <a href="summary.json">machine-readable summary</a>. Run the laboratory checker to reproduce the evidence; a displayed hash alone is not execution attestation.</p></section>
+<section><h2>Scope and qualifications</h2><ul id="limits"></ul></section>
+<script type="application/json" id="payload">@@SUMMARY@@</script>
+<script>
+"use strict";
+const model=JSON.parse(document.getElementById("payload").textContent);
+const phase=document.getElementById("phase"),cases=document.getElementById("case"),heal=document.getElementById("heal"),details=document.getElementById("details"),slots=document.getElementById("slots"),caption=document.getElementById("caption");
+let healed=false;
+function option(select,label,value){const e=document.createElement("option");e.textContent=label;e.value=String(value);select.appendChild(e);}
+function selected(){return model.panels[Number(phase.value)].rows[Number(cases.value)];}
+function draw(){
+ const r=selected(),after=healed&&r.healed!==undefined;
+ heal.hidden=r.healed===undefined;heal.textContent=after?"Show before healing":"Show after link healing";
+ caption.textContent=r.label+(r.healed===undefined?"":after?" — after healing":" — before healing");
+ details.textContent=JSON.stringify(after?r.healed:r.details,null,2);
+ slots.replaceChildren();
+ for(const [i,state] of (after?r.healed_slots:r.slots||[]).entries()){
+   const cell=document.createElement("span");cell.className=state;cell.textContent=String(i);cell.title="Slot "+i+": "+state;slots.appendChild(cell);
+ }
+}
+function choosePhase(){cases.replaceChildren();model.panels[Number(phase.value)].rows.forEach((r,i)=>option(cases,r.label,i));cases.value="0";healed=false;draw();}
+model.panels.forEach((p,i)=>option(phase,p.id+" · "+p.title,i));
+phase.value="0";phase.addEventListener("change",choosePhase);
+cases.addEventListener("change",()=>{healed=false;draw();});
+heal.addEventListener("click",()=>{if(selected().healed!==undefined){healed=!healed;draw();}});
+for(const entry of model.entries){const li=document.createElement("li"),a=document.createElement("a");a.href=entry.artifact;a.textContent=entry.id+" · "+entry.evidence_class;li.appendChild(a);const span=document.createElement("span");span.textContent=" — "+entry.bytes+" bytes · "+entry.sha256;li.appendChild(span);document.getElementById("evidence").appendChild(li);}
+for(const limit of model.qualifications){const li=document.createElement("li");li.textContent=limit;document.getElementById("limits").appendChild(li);}
+choosePhase();
+</script></body></html>
