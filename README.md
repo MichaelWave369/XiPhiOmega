@@ -111,3 +111,16 @@ modular traversal, canonical decimal strings and independent Python/JavaScript
 conformance. Run `python3 tests/test_modular_traversal.py` and
 `node tests/modular-traversal-conformance.mjs`. Normalized phase clocks remain
 the next phase; existing address and displacement meanings are preserved.
+
+## ΦInfinitum — Recursive Holographic Formation Machine
+
+[INFINITUM-001 E0](docs/INFINITUM-001.md) starts a separate, bounded research
+track for exact common-radical reduction of quadratic Boolean systems.
+The Rust reference counts solutions and reconstructs an original witness;
+a separate Python oracle checks ranks, counts and membership by exhaustive
+enumeration. Related pocket, gear, resonance and verification contracts
+remain independent. This is not a universal complexity or hardware claim.
+
+```sh
+python3 tests/test_infinitum_oracle.py
+```
