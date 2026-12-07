@@ -1,0 +1,36 @@
+INFINITUM-001 E0 — LOCAL_VERIFIED (new experiment only)
+Base: 3d849327fdc9acee7700a0970d089ac0bf494a59
+Authority: candidate only, no merge or native integration
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Python 3.12.16
+Linux 6.18.64 x86_64
+Commands: rustc --edition=2021 --test src/infinitum.rs -o /tmp/infinitum-tests
+
+running 11 tests
+test tests::all_affine ... ok
+test tests::budget ... ok
+test tests::deterministic_random_systems ... ok
+test tests::empty_system ... ok
+test tests::exhaustive_single_polynomials ... ok
+test tests::inconsistent ... ok
+test tests::invalid_input ... ok
+test tests::large_affine_shell ... ok
+test tests::no_variables ... ok
+test tests::parser_refusal ... ok
+test tests::worked_example ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+Command: python3 tests/test_infinitum_oracle.py
+Independent exhaustive oracle: 385 cases; six exact metrics and witness membership
+Large-shell analytic check: 60 variables, 2 core dimensions, 3 * 2^57 solutions
+Atomic batch refusal controls: 4
+SVG XML parsed; rendered to 900×580 PNG through sharp and visually inspected.
+rustfmt unavailable in the local toolchain; no formatter success claimed.
+Original source prototype retained; expanded with bounded batch parser, oracle and large affine shell.
+Baseline regression and remote CI tracked separately; not included in the counts above.
+ba42ff1f19338f325bc1622a0e35ca57c05cf7c1a5746f7287148c36fa7d57de  src/infinitum.rs
+90d4bb6f6aa3784537e0eefa2b3097da69efe94d030c2ad432704d364ea1aefa  tests/test_infinitum_oracle.py
+68f88589c1d991871a4ccb0b54af69314bdecf966d8649584728ff2be293b85a  docs/INFINITUM-001.md
+068b3ddb2e1ce5585a202eee7ca662ffe8354e37ee2ae6ed0e1bee1929ad3356  docs/infinitum/architecture.svg
+e748c5ec48a58a08d951697c7d2f954b62411d0e40590f72865d2723ed61e34a  .github/workflows/infinitum-common-radical-e0.yml
