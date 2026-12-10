@@ -1,0 +1,9 @@
+test_budgets_and_truncation (test_pocketrotor_file_source.FilePocketTests.test_budgets_and_truncation) ... ok
+test_corrupt_payload_rejected_before_stage (test_pocketrotor_file_source.FilePocketTests.test_corrupt_payload_rejected_before_stage) ... ok
+test_exact_half_and_bfloat_conversion (test_pocketrotor_file_source.FilePocketTests.test_exact_half_and_bfloat_conversion) ... ok
+test_file_to_compute_parity_and_slot_reuse (test_pocketrotor_file_source.FilePocketTests.test_file_to_compute_parity_and_slot_reuse) ... ok
+test_invalid_shape_dtype_expert_and_digest (test_pocketrotor_file_source.FilePocketTests.test_invalid_shape_dtype_expert_and_digest) ... ok
+test_packed_slice_and_independent_owned_matrix (test_pocketrotor_file_source.FilePocketTests.test_packed_slice_and_independent_owned_matrix) ... ok
+----------------------------------------------------------------------
+Ran 6 tests in 0.243s
+OK
