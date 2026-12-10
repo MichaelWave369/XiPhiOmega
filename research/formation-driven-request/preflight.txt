@@ -1,0 +1,1 @@
+Initial preflight: BLOCKED at Torch import under Python isolated mode (user site excluded); no request or matrix work. Three separate runs with the existing user-site runtime passed. No install or runtime configuration change.
