@@ -1,0 +1,83 @@
+{
+  "schema": "xpo.first-reflection.review.v1",
+  "plan_title": "ΞΦΩ — Operation First Convergence",
+  "reviewed_text_sha256": "4384313447f0c4597e017f2c399a4e78b5e4c874f769d0d48f00fc0bac5b5875",
+  "hash_scope": "UTF-8 concatenated Library-rendered lines; not a claim about raw upload bytes",
+  "stage": "R0.1",
+  "repository_baseline": "ad03feb98e1200266fca9141f02b3c2b130483e5",
+  "audit": [
+    {
+      "name": "XiPhiOmega",
+      "main": "ad03feb98e1200266fca9141f02b3c2b130483e5",
+      "tree": "deb70da077bc557977d12df14ba9ed8eece62504"
+    },
+    {
+      "name": "Altermath",
+      "main": "9506ff78dec6e14b5006039b87cc34aba33d0bc9",
+      "tree": "1a96b341f9c5d16981002085a3a8917ebb56525b"
+    },
+    {
+      "name": "NestedBubbleGear",
+      "main": "41cf5be77cdd9958db55ae8de4bab559f30d79e0",
+      "tree": "61e0e4306b2ef826b536e6e2273ef84a9d401666"
+    },
+    {
+      "name": "NBGPocketMesh",
+      "main": "7912d5bab40effb621906833f0ab83bad511018f",
+      "tree": "92e1269506c7f4179f7f729907dc3860622f9cb2"
+    },
+    {
+      "name": "PhiStream",
+      "main": "3dbffe98092bb17843c6ed3d4ff6b129c71a7436",
+      "tree": "677c8d5eb36d905da4773b41ec716b7867561e4b"
+    },
+    {
+      "name": "PhiGenesis",
+      "main": "0ea4c24a3b0961fccf7d38cf2d8445e24df391bc",
+      "tree": "3092e313708c0ebb06210e0e118362eeedcbb1de"
+    },
+    {
+      "name": "PhiFractalCity",
+      "main": "2c27d7bb8266fd5817c6cc0e5caa9de42f327a1c",
+      "tree": "b74640b99c17d1c7c6fa1c5c136e4a944e02ac73"
+    }
+  ],
+  "pinned_secondary_documents": [
+    {
+      "name": "Altermath",
+      "path": "docs/ABL_BELT_R0.md",
+      "reviewed": true
+    },
+    {
+      "name": "Altermath",
+      "path": "docs/CAUSAL_POCKET_MACHINE_R1.md",
+      "reviewed": true
+    },
+    {
+      "name": "NestedBubbleGear",
+      "path": "docs/POLY05_CROSS_TOPOLOGY_TRANSFER.md",
+      "reviewed": true
+    },
+    {
+      "name": "NBGPocketMesh",
+      "path": "docs/E2R8_EXACT_OPTIMIZATION_GAP.md",
+      "reviewed": true
+    },
+    {
+      "name": "PhiStream",
+      "path": "docs/POCKETROTOR_E4_NATIVE_CPU.md",
+      "reviewed": true
+    },
+    {
+      "name": "PhiStream",
+      "path": "docs/BATCHED_PREFILL_REAL_GATE.md",
+      "reviewed": true
+    },
+    {
+      "name": "PhiGenesis",
+      "path": "docs/cycle3/phase2/controlling-mission.md",
+      "reviewed": true
+    }
+  ],
+  "scope": "Read-only targeted audit and isolated additive local prototype. No publication, pushes, other repo modifications, integration, additional rungs or external attribution approval."
+}
