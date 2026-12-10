@@ -1,0 +1,3 @@
+Attempt 1: REFUSED at Mesh SHA-256 pin (transcription error); no pocket reads.
+Attempt 2: REFUSED at same gate (remaining transcription error); no pocket reads.
+Attempts 3-5: passed with the original verified Mesh digest, unchanged guard.
