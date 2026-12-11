@@ -1,0 +1,1 @@
+{"application_matrix_payload_bytes":48,"cases":7,"deliberate_process_exits":4,"does_not_run_producer":true,"fixture_matrix_reads":3,"inconsistent_evidence_refusals":5,"power_loss_tested":false,"receipt_sha256":"2381562ceec0e425b7536e478542a198c757eeef3273eddb65966d1c952e77ff","replays_byte_identical":3,"schema":"xpo.durable-request-independent-verifier.v1"}
