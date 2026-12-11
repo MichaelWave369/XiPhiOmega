@@ -1,0 +1,1 @@
+{"checked_cases":8,"fixture_reads":5,"identical_receipts":3,"inconsistent_receipts_refused":6,"launches_producer":false,"matrix_payload_bytes":80,"paired_claim_attempts":8,"receipt_sha256":"87aad01ec359a21a7b2cbc627fb1325d8627069bc68592469f5d9622c647c3ef","replayed_results":4,"schema":"xpo.competing-supervisors-independent-check.v1"}
