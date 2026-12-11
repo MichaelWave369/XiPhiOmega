@@ -1,0 +1,1 @@
+{"actual_process_exit_cuts":7,"cases":8,"cold_external_retries":0,"cold_finalizations":2,"identical_receipts":3,"inconsistent_receipts_refused":6,"launches_producer":false,"receipt_sha256":"f7b99b8005ac2f7794af58a19142b0bd86379ea606f1a5ff794fe7aa3842edab","schema":"xpo.cold-evidence-independent-verification.v1"}
